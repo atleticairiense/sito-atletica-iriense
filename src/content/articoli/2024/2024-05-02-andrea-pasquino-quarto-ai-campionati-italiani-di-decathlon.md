@@ -1,0 +1,7 @@
+---
+title: "Andrea Pasquino quarto ai Campionati Italiani di decathlon"
+date: '2024-05-02T08:57'
+categorie: ["Assoluti"]
+vecchio_link: "https://iriense.wordpress.com/2024/05/02/andrea-pasquino-quarto-ai-campionati-italiani-di-decathlon/"
+---
+Con un quarto posto di categoria si è conclusa la gara di Andrea Pasquino ai Campionati Italiani di prove multiple di Vercelli. Il portacolori dell’Atletica Iriense ha totalizzato al termine delle dieci prove del programma tecnico 3032 punti. Con un po’ di sfortuna è iniziata la prima giornata. Una caduta nei m 100 con ostacoli ha condizionato il crono che è risultato di 33”62. Ben al di sopra delle capacità dell’atleta. Caparbiamente è iniziata la ricorsa per risollevare la situazione. 407 punti nei m 100 con il tempo di 16”42. Nel getto del peso ha ottenuto m 6,67 pari a 419 punti, poi m 3,60 nel salto in lungo (445) e 1’21”43 nei m 400 con 244 punti. La caduta negli ostacoli ha procurato a Pasquino una contusione a una spalla che non gli ha permesso di saltare con l’asta, quindi 0 punti nel tabellino, Gli atleti sono passati alla pedana dell’alto. Il senior vogherese ha valicato l’asticella a m 1,18 pari a 472 punti. Quindi ha lanciato il disco da 1 chilo a m 20,05 (295 punti). Nel lancio del giavellotto ha ottenuto la misura di m 15,63 (212 punti). Con i m 1500 si è conclusa la fatica dell’iriensino, che ha tagliato il traguardo in 6’28”90 con un bottino di 538 punti.

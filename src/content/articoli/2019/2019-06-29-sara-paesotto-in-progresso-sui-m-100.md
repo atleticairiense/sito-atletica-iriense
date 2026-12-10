@@ -1,0 +1,7 @@
+---
+title: "SARA PAESOTTO IN PROGRESSO SUI M. 100"
+date: '2019-06-29T16:06'
+categorie: ["Assoluti"]
+vecchio_link: "https://iriense.wordpress.com/2019/06/29/sara-paesotto-in-progresso-sui-m-100/"
+---
+![](/uploads/wp/2019/06/20190612_215512-1.jpg)Sara Paesotto, nel corso della 1° Notturna di atletica leggera organizzata a Rovellasca, ha portato il suo primato personale sui m. 100 a 12″83. Sara, aveva già corso sotto i tredici secondi la settimana scorsa a Pavia, è partita in maniera efficace dai blocchi ed ha continuato sulle spinte fino al traguardo. Successivamente si è impegnata anche sui m. 400, ma caldo ed umidità hanno frenato la nostra atleta che ha terminato in1’03″94. Kimberly Zella ha corso i m. 100 in 13″54 disturbata nei metri finali dal riacutizzarsi di un dolore al ginocchio. Alberto Suescun ha confermato con 16″66 sui m. 110 ad ostacoli di padroneggiare questa specialità, poi sui m. 400 in una batteria dove ha praticamente corso da solo ha fermato il cronometro su 53″02. In progresso sul giro di pista anche l’allievo Catalin Alex Banienschi che ha tolto due decimi al suo primato personale vincendo la sua batteria in 53″33. Nel salto in lungo personal best per Bartolomeo Pescador che nella seconda prova ha raggiunto m. 6,29, quinto in classifica generale, alle sue spalle Andrea Censurini con m. 6,20 e qualche difficoltà nel trovare le giuste spinte nelle rincorse, mentre il loro tecnico Stefano Ferraris non è riuscito ad esprimersi sui suoi standard.

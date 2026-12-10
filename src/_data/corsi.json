@@ -1,0 +1,16 @@
+{
+  "stagione": "2026-2027",
+  "titolo": "Corsi per bambini e ragazzi",
+  "annuncio": "Lunedì 22 settembre 2025 ripartono i corsi organizzati dall’Atletica Iriense. I nostri istruttori Alberto, Alessandro, Federica, Marco, Matei, Sara, Sonia e Tamara sono già sui blocchi di partenza.",
+  "locandina": "/uploads/wp/2025/10/planning-corsi-25-26-giovanile.jpg",
+  "benvenuti": "Per maggiori informazioni relative ai corsi di avviamento all’atletica leggera consulta i gruppi qui sotto ed eventualmente contatta il tecnico di riferimento.",
+  "gruppi": [
+    { "tecnico": "Sara Paesotto", "annoDa": 2012, "annoA": 2013, "quando": "Martedì, giovedì e venerdì · 17.30–19.00", "dove": "Campo Giovani" },
+    { "tecnico": "Matei Sacarea", "annoDa": 2014, "annoA": 2015, "quando": "Martedì e giovedì · 17.30–19.00", "dove": "Campo Giovani" },
+    { "tecnico": "Federica Strada", "annoDa": 2016, "annoA": 2017, "quando": "Lunedì e venerdì · 17.00–18.00", "dove": "Campo Giovani / palestra" },
+    { "tecnico": "Alessandro Madama", "annoDa": 2018, "annoA": 2019, "quando": "Martedì e giovedì · 17.00–18.00", "dove": "Campo Giovani / palestra" },
+    { "tecnico": "Sara Paesotto", "annoDa": 2020, "annoA": 2021, "quando": "Mercoledì 17.00–18.00 · sabato 10.30–11.30", "dove": "Campo Giovani / palestra" },
+    { "tecnico": "Tamara Nespoli", "annoDa": 2022, "annoA": 2023, "quando": "Sabato · 9.30–10.15", "dove": "Campo Giovani / palestra" }
+  ],
+  "nota": "Per informazioni scrivere a atleticairiense@gmail.com"
+}

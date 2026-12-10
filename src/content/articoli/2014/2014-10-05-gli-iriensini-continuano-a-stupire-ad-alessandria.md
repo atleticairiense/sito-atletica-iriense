@@ -1,0 +1,10 @@
+---
+title: "GLI IRIENSINI CONTINUANO A STUPIRE AD ALESSANDRIA"
+date: '2014-10-05T08:37'
+categorie: ["Assoluti"]
+vecchio_link: "https://iriense.wordpress.com/2014/10/05/gli-iriensini-continuano-a-stupire-ad-alessandria/"
+---
+![Rebecca Pesando](/uploads/wp/2014/10/2014-04-26-16-47-36.jpg)
+*Rebecca Pesando*
+
+Nel corso di una manifestazione interregionale che si è svolta sabato ad Alessandria i giovani portacolori dell’Iriense Voghera hanno vinto o migliorato le loro prestazioni in atletica. Rebecca Pesando, che agli scorsi campionati regionali di categoria di Chiari ha ottenuto 11″44 sui m. 80 e m. 4,18 nel salto in lungo, ha vinto la gara dei m. 80 migliorando il suo primato personale con il tempo di 10″9 e poi ha superato i quattro metri nel lungo. Rebecca correrà e rappresenterà la Lombardia, nel prossimo fine settimana a Borgo Valsugana nel corso dei Campionati Italiani di categoria, nella gara di velocità. Sempre tra le cadette Erika Bega ha migliorato i suoi primati personali nel lungo e sui m. 80. Nella categoria allieve secondo posto per Alessia Milanesi che ha corso i m. 100 in 13″9, poco dietro Giorgia Dal Pan con il tempo di 14″5 e m. 3,76 nel salto in lungo. Alberto Suescun ha limato i suoi primati stagionali sui m. 100 che ha corso in 12″1 e sui m. 400 terminati in 55″7. Matteo Vegezzi nel salto in lungo ha confermato il suo potenziale di saltatore da 6 metri ed oltre ottenendo m. 5,79 (miglior allievo), ma ha dimostrato di essere più preciso e sicuro nella fase di rincorsa determinante per i risultati a venire, tra i master Stefano Ferraris, nonostante una grande precisione sull’asse di battuta, è atterrato a m. 4,24. Lo junior Stefano Marchese sull’ultima gara dell’anno sui m. 1500 ha migliorato il suo primato personale fermando il cronometro a 4’34″1 e centrando il quarto posto assoluto nella classifica generale. Stefano ha distribuito con saggezza le sue forze chiudendo molto forte l’ultimo giro ed è atteso ad un grande tempo nell’ultimo gara della stagione, i m. 1000 del Meeting d’Autunno di Voghera.

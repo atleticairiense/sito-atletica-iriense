@@ -1,0 +1,58 @@
+# Ogni notte aggiorna da solo i record sociali con i risultati ufficiali FIDAL
+# (regole in scripts/fidal/regole.mjs). Non serve toccare questo file.
+# Per lanciarlo subito: Actions › Record dai dati FIDAL › Run workflow.
+name: Record dai dati FIDAL
+
+on:
+  schedule:
+    - cron: "37 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: record
+  cancel-in-progress: false
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Scarica i file del sito
+        uses: actions/checkout@v4
+
+      - name: Prepara Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Installa gli strumenti
+        run: npm ci
+
+      - name: Leggi i risultati FIDAL e aggiorna i record
+        run: node scripts/aggiorna-record.mjs
+
+      - name: Salva e pubblica il sito
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(git status --porcelain src/_data scripts/fidal)" ]; then
+            echo "Niente di nuovo."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/_data/record.json src/_data/fidal.json scripts/fidal/atleti.json
+          CAMBIATI=$(git diff --cached --name-only | grep -c '^src/_data/record.json' || true)
+          git commit -m "Record FIDAL: $(cat "$RUNNER_TEMP/riepilogo-record.txt")"
+          for i in 1 2 3; do
+            git pull --rebase && git push && break
+            sleep 10
+          done
+          if [ "$CAMBIATI" != "0" ]; then
+            gh workflow run pubblica.yml --ref main
+          fi

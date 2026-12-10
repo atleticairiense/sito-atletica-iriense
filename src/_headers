@@ -1,0 +1,11 @@
+# Regole per Cloudflare: le immagini ottimizzate non cambiano mai nome,
+# quindi i browser possono tenerle in memoria a lungo (sito più veloce).
+/img/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/fonts/*
+  Cache-Control: public, max-age=2592000
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin

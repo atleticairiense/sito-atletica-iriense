@@ -1,0 +1,9 @@
+---
+title: "Luca Vignati record sui m. 60"
+date: '2007-10-13T22:21'
+categorie: ["Giovanile"]
+vecchio_link: "https://iriense.wordpress.com/2007/10/13/luca-vignati-record-sui-m-60/"
+---
+A Ravenna, nel corso del criterium nazionale di atletica leggera della categoria cadetti svoltosi il 13 ottobre, Andrea Banchiera ha confermato la prestazione d’ammissione ai campionati e si è classificato all’ottavo posto in Italia sui m. 2000 con il tempo di 6’01″85 e Michael Rinella, nel lancio del martello con m. 42,12 è arrivato quindicesimo.
+
+Il medesimo giorno al Campo Giovani di Voghera l’Atletica Iriense ha organizzato il Meeting Giovanile d’Autunno la manifestazione di chiusura dell’attività su pista della provincia di Pavia per il 2007. Luca Vignati ha stabilito sui m. 60 il nuovo record vogherese della categoria ragazzi con il tempo di 7″9 e poi ha vinto la gara sui m. 1000 con il personale di 3’18″4 così come si sono migliorati nelle stesse gare Nicolò Rovati e Lorenzo Risetti, sempre tra i ragazzi Michele Rosa ha vinto il salto in alto con m. 1,45 e sui m. 60 hanno ben figurato Luca Operato e Marco Gualco. Esordio in campo femminile per Valentina Olioso che ha dimostrato buone doti di velocista, mentre tra le cadette Federica Elefanti e Giulia Curone si sono impegnate nella velocità, nel salto in alto e sui m. 1000. Nella categoria cadetti Dominik Lietavec ha vinto la gara di salto in alto, mentre Matteo Casarini si è imposto su Simone Rebuffi nei m. 1000. I gruppi che hanno più entusiasmato sono stati quelli degli esordienti seguiti da Barbara Volpini e Federica Strada che nel triathon composto da velocità, peso e lungo hanno gareggiato con entusiasmo e grinta degni di atleti di alto livello. Questi ragazzini che frequentano i corsi di Avviamento allo Sport organizzati dall’Atletica Iriense Voghera saranno il futuro della società e dalla settimana prossima passeranno ad allenarsi in palestra.

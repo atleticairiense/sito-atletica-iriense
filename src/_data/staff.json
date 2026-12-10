@@ -1,0 +1,25 @@
+{
+  "dirigenti": [
+    { "ruolo": "Presidente", "nome": "Lorenzo Somenzini", "foto": "/uploads/wp/2024/05/screenshot-2024-05-08-154612.png" },
+    { "ruolo": "Direttore tecnico", "nome": "Barbara Volpini", "foto": "/uploads/wp/2024/05/barbara.jpg" }
+  ],
+  "allenatori": [
+    { "nome": "Andrea", "settore": "Fondo, velocità e salti" },
+    { "nome": "Alberto", "settore": "Fondo, velocità e salti" },
+    { "nome": "Sonia", "settore": "Fondo, velocità e salti" }
+  ],
+  "istruttori": ["Alberto", "Alessandro", "Federica", "Marco", "Matei", "Sara", "Sonia", "Tamara"],
+  "amatori": [
+    { "nome": "Giovanni Brega", "telefono": "349 325 6790" },
+    { "nome": "Lorenzo Somenzini", "telefono": "348 080 9369" }
+  ],
+  "gruppi": [
+    { "nome": "Gruppo A", "descrizione": "Allievi e qualche veterano", "foto": "/uploads/wp/2012/08/gruppo-a-allievi-e-veterani.jpg" },
+    { "nome": "Gruppo B", "descrizione": "Cadetti", "foto": "/uploads/wp/2012/09/gruppob.jpg" },
+    { "nome": "Gruppo C", "descrizione": "Ragazzi", "foto": "/uploads/wp/2012/08/gruppoc.jpg" },
+    { "nome": "Gruppo D", "descrizione": "Esordienti B", "foto": "/uploads/wp/2012/09/gruppo-d-esordienti-b.jpg" },
+    { "nome": "Gruppo E", "descrizione": "Esordienti B", "foto": "/uploads/wp/2012/09/gruppo-e-esordienti-b.jpg" },
+    { "nome": "Gruppo F", "descrizione": "Esordienti C", "foto": "/uploads/wp/2012/09/gruppo-f-esordienti-c.jpg" },
+    { "nome": "La prima squadra", "descrizione": "L’agonistica", "foto": "/uploads/wp/2012/09/2012cds.jpg" }
+  ]
+}

@@ -1,0 +1,7 @@
+---
+title: "L’Atletica Iriense Voghera campione provinciale"
+date: '2006-04-09T20:19'
+categorie: ["Giovanile"]
+vecchio_link: "https://iriense.wordpress.com/2006/04/09/latletica-iriense-voghera-campione-provinciale/"
+---
+Domenica 9 aprile al Campo C.O.N.I.  di Pavia si sono svolti i Campionati Provinciali di staffette delle categorie giovanili di atletica leggera. Titolo provinciale nella categoria ragazzi per il quartetto dell’Atletica Iriense Voghera, seguito dalla Prof.ssa Barbara Volpini, composto da Duccio Prassoli, Nicola Melchionni, Filippo Bassi e Luca Vignati che ha corsa la 4×100 in 1’08″54.  Positivi anche i risultati delle staffette 4×50 metri della categoria esordienti con il secondo posto di Delfitto Martina, Chiara Gandini, Nicolò Codecco e Carolina Digiacomo in 34″62, quarto posto per Alberto Le Caldare, Pietro Marenzi, Eugenio Bianchi e Vittorio Bassi, ottavi Ruggero Balma, Mario Brizzi, Mattia Lo Bianco e Simone Turco, undicesimi Filippo, Prassoli, Vetrice Le Caldare, Anna e Caterina Faravelli, dodicesimi Riccardo Bergomi, Carlo Villani, Gabriele e Leonardo Tambussi. Di rilievo la prestazione sui m. 60 di Luca Vignati che ha vinto la categoria ragazzi con 9″10 e nel salto in  lungo maschile di Nicolò Codecco che ha saltato m. 3,32 e Mattia Lo Bianco con m. 2,88; mentre tra le esordienti femminili Carolina Digiacomo ha ottenuto m. 3,05 e Martina Delfitto m. 2,68.

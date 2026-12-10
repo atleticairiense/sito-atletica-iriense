@@ -1,0 +1,12 @@
+// Impostazioni per pubblicare il sito su Cloudflare (Workers, solo file statici).
+// Non serve toccare questo file. Il nome qui sotto compare nell'indirizzo
+// gratuito: https://www.<nome-scelto-su-cloudflare>.workers.dev
+{
+  "name": "www",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./_site",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}

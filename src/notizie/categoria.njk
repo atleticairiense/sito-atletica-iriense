@@ -1,0 +1,21 @@
+---
+layout: layouts/base.njk
+bodyClass: pagina-notizie
+pagination:
+  data: collections.pagineCategorie
+  size: 1
+  alias: cat
+  addAllPagesToCollections: false
+permalink: "notizie/categoria/{{ cat.slug }}/{% if cat.pagina > 1 %}pagina/{{ cat.pagina }}/{% endif %}index.html"
+eleventyComputed:
+  title: "{{ cat.nome }}{% if cat.pagina > 1 %} · pagina {{ cat.pagina }}{% endif %} · Notizie"
+  description: "Tutte le notizie della categoria {{ cat.nome }} dell'Atletica Iriense Voghera."
+---
+{%- set articoli = cat.articoli %}
+{%- set titoloLista = cat.nome %}
+{%- set catAttiva = cat.nome %}
+{%- set totale = cat.totale %}
+{%- set paginaN = cat.pagina %}
+{%- set pagineTot = cat.pagine %}
+{%- set baseUrl = "/notizie/categoria/" + cat.slug + "/" %}
+{% include "partials/lista-notizie.njk" %}

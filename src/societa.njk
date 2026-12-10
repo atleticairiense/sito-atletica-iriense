@@ -1,0 +1,96 @@
+---
+layout: layouts/base.njk
+title: Squadre e staff
+permalink: /societa/
+description: "L'A.S.D. Atletica Iriense Voghera: presidente, direttore tecnico, allenatori, istruttori e gruppi di atleti, dai più piccoli alla prima squadra."
+bodyClass: pagina-societa
+ogFoto: /uploads/wp/2012/09/2012cds.jpg
+---
+<section class="page-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Percorso"><a href="/">Home</a><span aria-hidden="true">/</span><span>Società</span></nav>
+    <h1 class="page-title">Squadre e staff</h1>
+    <p class="page-lead">{{ site.fidal.atleti }} atleti tesserati FIDAL ({{ site.fidal.uomini }} uomini e {{ site.fidal.donne }} donne, dati FIDAL {{ site.fidal.aggiornato }}), più i bambini dei corsi di avviamento e il gruppo amatori.</p>
+  </div>
+</section>
+
+<section class="sec sec--tight" aria-labelledby="dir-title" data-pagefind-body>
+  <div class="wrap">
+    <h2 class="h2" id="dir-title">Chi guida la società</h2>
+    <div class="people">
+      {%- for d in staff.dirigenti %}
+      <article class="person">
+        <div class="person__ph">{% if d.foto %}<img src="{{ d.foto }}" alt="{{ d.nome }}" sizes="240px">{% endif %}</div>
+        <p class="person__role">{{ d.ruolo }}</p>
+        <h3 class="person__name">{{ d.nome }}</h3>
+      </article>
+      {%- endfor %}
+      <article class="person person--list">
+        <p class="person__role">Allenatori · fondo, velocità e salti</p>
+        <ul class="tags-list">{% for a in staff.allenatori %}<li>{{ a.nome }}</li>{% endfor %}</ul>
+        <p class="person__role">Istruttori dei corsi giovanili</p>
+        <ul class="tags-list">{% for i in staff.istruttori %}<li>{{ i }}</li>{% endfor %}</ul>
+        <p class="person__role">Referenti amatori</p>
+        <ul class="tags-list">{% for a in staff.amatori %}<li>{{ a.nome }}</li>{% endfor %}</ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+{%- if collections.albo.length %}
+<section class="sec sec--ink" aria-labelledby="albo-title">
+  <div class="wrap">
+    <div class="sec__head">
+      <h2 class="h2" id="albo-title">Momenti da ricordare</h2>
+      <p class="sec__note">Titoli, medaglie e record che hanno fatto la storia recente della società.</p>
+    </div>
+    <ol class="albo">
+      {%- for post in collections.albo %}
+      <li><a href="{{ post.url }}"><time datetime="{{ post.date | ymd }}">{{ post.date | anno }}</time><span>{{ post.data.title | safe }}</span></a></li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+{%- endif %}
+
+<section class="sec sec--tight" aria-labelledby="campo-title">
+  <div class="wrap split">
+    <div class="split__text">
+      <h2 class="h2" id="campo-title">La casa dell’Iriense: il Campo Giovani</h2>
+      <p>Il Campo Giovani di via Barbieri, con la sua pista di atletica, è il luogo dove la società si allena e organizza le sue gare dagli anni settanta. Il Comune di Voghera ne ha affidato la gestione all’Atletica Iriense, «associazione storicamente impegnata nella promozione dell’atletica leggera per tutte le fasce d’età».</p>
+      <p>Negli ultimi anni il Comune ha rifatto il manto erboso (2023), rinnovato l’impianto di irrigazione con una vasca di recupero dell’acqua piovana e installato un nuovo impianto di riscaldamento ibrido. Dall’ottobre 2024 il campo ospita anche le partite casalinghe dell’Atletico Voghera; in passato è stato la casa del Rugby Voghera (2005–2018).</p>
+      <p class="small">Fonte: comunicato stampa del Comune di Voghera, 6 marzo 2025.</p>
+      <a class="btn btn--line" href="/contatti/">Come arrivare</a>
+    </div>
+    <figure class="split__media"><img src="/uploads/wp/2026/10/026-ott-3-eso-meet.jpg" alt="Esordienti al Campo Giovani durante il Meeting di Voghera" sizes="(min-width: 900px) 45vw, 100vw"></figure>
+  </div>
+</section>
+
+<section class="sec sec--paper" aria-labelledby="grp-title">
+  <div class="wrap">
+    <div class="sec__head">
+      <h2 class="h2" id="grp-title">I gruppi</h2>
+      <p class="sec__note">Le foto storiche dei gruppi di allenamento, dalla prima squadra agli esordienti.</p>
+    </div>
+    <ul class="groups" data-gallery>
+      {%- for g in staff.gruppi %}
+      <li class="group{% if loop.last %} group--wide{% endif %}">
+        <figure>
+          <img src="{{ g.foto }}" alt="{{ g.nome }} — {{ g.descrizione }}" sizes="(min-width: 900px) 33vw, 100vw" data-caption="{{ g.nome }} · {{ g.descrizione }}">
+          <figcaption><b>{{ g.nome }}</b> {{ g.descrizione }}</figcaption>
+        </figure>
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="sec sec--tight" aria-labelledby="more-title">
+  <div class="wrap tiles">
+    <h2 class="sr-only" id="more-title">Approfondisci</h2>
+    <a class="tile" href="/storia/"><b>Storia</b><span>Dal 1895 a oggi, tappa per tappa</span></a>
+    <a class="tile" href="/amatori/"><b>Amatori</b><span>Over 35 e appassionati di corsa</span></a>
+    <a class="tile" href="/record/"><b>Record</b><span>Le migliori prestazioni di sempre</span></a>
+    <a class="tile" href="/regolamento/"><b>Regolamento</b><span>Tesseramento, quote e certificati</span></a>
+  </div>
+</section>

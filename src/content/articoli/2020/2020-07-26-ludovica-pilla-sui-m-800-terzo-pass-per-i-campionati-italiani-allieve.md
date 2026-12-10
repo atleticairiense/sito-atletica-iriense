@@ -1,0 +1,7 @@
+---
+title: "LUDOVICA PILLA TERZO PASS SUI M. 800 PER I CAMPIONATI ITALIANI ALLIEVE"
+date: '2020-07-26T20:40'
+categorie: ["Assoluti","Giovanile","Notizie"]
+vecchio_link: "https://iriense.wordpress.com/2020/07/26/ludovica-pilla-sui-m-800-terzo-pass-per-i-campionati-italiani-allieve/"
+---
+![](/uploads/wp/2020/07/img-20200726-wa0003.jpg)A Bergamo nel tradizionale meeting di atletica “Trofeo dell’anguria” l’allieva Ludovica Pilla ha ottenuto il terzo minimo di partecipazione ai campionati italiani di categoria previsti a Rieti ai primi di settembre di quest’anno correndo i m. 800 in 2’23″61. Ludovica si è trovata particolarmente bene sul doppio giro di pista riuscendo a correre con facilità e praticamente in solitario perchè non ha trovato avversarie che l’hanno stimolata nella sua batteria. Il precedente impegno agonistico sui m. 400 ad ostacoli di Alessandria le ha lasciato nelle gambe qualche dolorino muscolare che è passato dopo i primi duecento metri di gara favorendo la progressione che le ha permesso di vincere la serie e di classificarsi seconda tra le allieve presenti. In gara anche i maschi della velocità con Eric Martines che è incappato in una partenza falsa sui m. 100 e relativa squalifica che gli ha impedito un ulteriore miglioramento del suo personal best, Alberto Casareale ha terminato in 12″00 con una partenza poco reattiva e Riccardo Freggiaro è sceso di poco sotto i tredici secondi con qualche difficoltà sul finale gara. Sui m. 400 rientro agonistico per Catalin Alex Banienschi che ha ottenuto 53″55.

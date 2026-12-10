@@ -1,0 +1,275 @@
+{
+  "aggiornato": "2026-12-10",
+  "ultimiCambi": [
+    {
+      "quando": "2026-12-10",
+      "tipo": "nuova specialità",
+      "sesso": "F",
+      "categoria": "Indoor",
+      "specialita": "60 m",
+      "prestazione": "7″83",
+      "atleta": "La Barbera Delia"
+    },
+    {
+      "quando": "2026-12-10",
+      "tipo": "record migliorato",
+      "sesso": "F",
+      "categoria": "Ragazzi",
+      "specialita": "60 m",
+      "prestazione": "8″60",
+      "atleta": "La Barbera Delia"
+    },
+    {
+      "quando": "2026-12-10",
+      "tipo": "record migliorato",
+      "sesso": "F",
+      "categoria": "Ragazzi",
+      "specialita": "600 m",
+      "prestazione": "1’51″14",
+      "atleta": "Costa Alice"
+    },
+    {
+      "quando": "2026-12-10",
+      "tipo": "nuova specialità",
+      "sesso": "F",
+      "categoria": "Indoor",
+      "specialita": "Lungo",
+      "prestazione": "4,24 m",
+      "atleta": "Aramini Sole"
+    },
+    {
+      "quando": "2026-12-10",
+      "tipo": "record migliorato",
+      "sesso": "F",
+      "categoria": "Cadetti",
+      "specialita": "Triplo",
+      "prestazione": "9,50 m",
+      "atleta": "Campora Emma"
+    },
+    {
+      "quando": "2026-12-10",
+      "tipo": "record migliorato",
+      "sesso": "F",
+      "categoria": "Assoluti",
+      "specialita": "Triplo",
+      "prestazione": "9,50 m",
+      "atleta": "Campora Emma"
+    },
+    {
+      "quando": "2026-12-10",
+      "tipo": "nuova specialità",
+      "sesso": "F",
+      "categoria": "Ragazzi",
+      "specialita": "Tetrathlon",
+      "prestazione": "2.310 punti",
+      "atleta": "Costa Alice"
+    },
+    {
+      "quando": "2026-12-10",
+      "tipo": "record migliorato",
+      "sesso": "F",
+      "categoria": "Ragazzi",
+      "specialita": "2000 m",
+      "prestazione": "7’47″24",
+      "atleta": "Costa Alice"
+    },
+    {
+      "quando": "2026-12-10",
+      "tipo": "nuova specialità",
+      "sesso": "M",
+      "categoria": "Indoor",
+      "specialita": "60 m",
+      "prestazione": "7″03",
+      "atleta": "Pacelli Mario Gianluca"
+    },
+    {
+      "quando": "2026-12-10",
+      "tipo": "nuova specialità",
+      "sesso": "M",
+      "categoria": "Indoor",
+      "specialita": "Lungo",
+      "prestazione": "6,54 m",
+      "atleta": "Censurini Andrea"
+    },
+    {
+      "quando": "2026-12-10",
+      "tipo": "nuova specialità",
+      "sesso": "M",
+      "categoria": "Ragazzi",
+      "specialita": "Tetrathlon",
+      "prestazione": "1.749 punti",
+      "atleta": "Bucoveanu Eduard Antonio"
+    },
+    {
+      "quando": "2026-12-10",
+      "tipo": "record migliorato",
+      "sesso": "M",
+      "categoria": "Assoluti",
+      "specialita": "200 m",
+      "prestazione": "22″06",
+      "atleta": "Casareale Alberto"
+    },
+    {
+      "quando": "2026-12-10",
+      "tipo": "record migliorato",
+      "sesso": "M",
+      "categoria": "Assoluti",
+      "specialita": "800 m",
+      "prestazione": "1’56″85",
+      "atleta": "Locatelli Matteo"
+    },
+    {
+      "quando": "2026-12-10",
+      "tipo": "nuova specialità",
+      "sesso": "M",
+      "categoria": "Indoor",
+      "specialita": "800 m",
+      "prestazione": "2’13″74",
+      "atleta": "Censurini Andrea"
+    },
+    {
+      "quando": "2026-12-10",
+      "tipo": "record migliorato",
+      "sesso": "M",
+      "categoria": "Assoluti",
+      "specialita": "Miglio",
+      "prestazione": "4’32″21",
+      "atleta": "Locatelli Matteo"
+    },
+    {
+      "quando": "2026-12-10",
+      "tipo": "nuova specialità",
+      "sesso": "F",
+      "categoria": "Indoor",
+      "specialita": "400 m",
+      "prestazione": "1’02″59",
+      "atleta": "Pilla Ludovica"
+    },
+    {
+      "quando": "2026-12-10",
+      "tipo": "nuova specialità",
+      "sesso": "F",
+      "categoria": "Indoor",
+      "specialita": "60 hs",
+      "prestazione": "8″75",
+      "atleta": "La Barbera Delia"
+    },
+    {
+      "quando": "2026-12-10",
+      "tipo": "record migliorato",
+      "sesso": "F",
+      "categoria": "Assoluti",
+      "specialita": "100 hs",
+      "prestazione": "14″33",
+      "atleta": "La Barbera Delia"
+    },
+    {
+      "quando": "2026-12-10",
+      "tipo": "nuova specialità",
+      "sesso": "F",
+      "categoria": "Allievi",
+      "specialita": "Peso 3 kg",
+      "prestazione": "9,41 m",
+      "atleta": "Ferri Alessia"
+    },
+    {
+      "quando": "2026-12-10",
+      "tipo": "nuova specialità",
+      "sesso": "F",
+      "categoria": "Indoor",
+      "specialita": "Peso",
+      "prestazione": "8,06 m",
+      "atleta": "Ferri Alessia"
+    },
+    {
+      "quando": "2026-12-10",
+      "tipo": "record migliorato",
+      "sesso": "F",
+      "categoria": "Assoluti",
+      "specialita": "400 hs",
+      "prestazione": "1’08″29",
+      "atleta": "Nichele Aurora"
+    },
+    {
+      "quando": "2026-12-10",
+      "tipo": "nuova specialità",
+      "sesso": "M",
+      "categoria": "Indoor",
+      "specialita": "400 m",
+      "prestazione": "55″59",
+      "atleta": "Belino Edoardo"
+    },
+    {
+      "quando": "2026-12-10",
+      "tipo": "record migliorato",
+      "sesso": "M",
+      "categoria": "Assoluti",
+      "specialita": "400 hs",
+      "prestazione": "54″78",
+      "atleta": "Belino Edoardo"
+    },
+    {
+      "quando": "2026-12-10",
+      "tipo": "record migliorato",
+      "sesso": "M",
+      "categoria": "Assoluti",
+      "specialita": "1500 m",
+      "prestazione": "4’06″21",
+      "atleta": "Locatelli Matteo"
+    },
+    {
+      "quando": "2026-12-10",
+      "tipo": "nuova specialità",
+      "sesso": "M",
+      "categoria": "Indoor",
+      "specialita": "Alto",
+      "prestazione": "1,62 m",
+      "atleta": "Censurini Andrea"
+    },
+    {
+      "quando": "2026-12-10",
+      "tipo": "nuova specialità",
+      "sesso": "M",
+      "categoria": "Indoor",
+      "specialita": "200 m",
+      "prestazione": "22″54",
+      "atleta": "Casareale Alberto"
+    },
+    {
+      "quando": "2026-12-10",
+      "tipo": "nuova specialità",
+      "sesso": "M",
+      "categoria": "Assoluti",
+      "specialita": "10 km su strada",
+      "prestazione": "34’36″",
+      "atleta": "Ferro Luca"
+    },
+    {
+      "quando": "2026-12-10",
+      "tipo": "nuova specialità",
+      "sesso": "F",
+      "categoria": "Indoor",
+      "specialita": "200 m",
+      "prestazione": "27″28",
+      "atleta": "Milanesi Alessia"
+    },
+    {
+      "quando": "2026-12-10",
+      "tipo": "nuova specialità",
+      "sesso": "F",
+      "categoria": "Assoluti",
+      "specialita": "Mezza maratona",
+      "prestazione": "1h37’07″",
+      "atleta": "Nolazco Ladimir Alicia"
+    },
+    {
+      "quando": "2026-12-10",
+      "tipo": "nuova specialità",
+      "sesso": "F",
+      "categoria": "Assoluti",
+      "specialita": "10 km su strada",
+      "prestazione": "43’43″",
+      "atleta": "Nolazco Ladimir Alicia"
+    }
+  ]
+}

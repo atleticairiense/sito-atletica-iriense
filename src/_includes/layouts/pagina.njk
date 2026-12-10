@@ -1,0 +1,59 @@
+---
+layout: layouts/base.njk
+---
+<section class="page-head{% if copertina %} page-head--photo{% endif %}">
+  {%- if copertina %}<div class="page-head__media"><img src="{{ copertina }}" alt="" loading="eager" fetchpriority="high" sizes="100vw"></div>{% endif %}
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Percorso"><a href="/">Home</a><span aria-hidden="true">/</span>{% if sezione %}<a href="{{ sezione.url }}">{{ sezione.nome }}</a><span aria-hidden="true">/</span>{% endif %}<span>{{ title }}</span></nav>
+    <h1 class="page-title">{{ title }}</h1>
+    {%- if intro %}<p class="page-lead">{{ intro }}</p>{% endif %}
+  </div>
+</section>
+
+<div class="sec sec--tight" data-pagefind-body>
+  <div class="wrap page-grid">
+    <div class="prose">
+      {{ content | safe }}
+    </div>
+    {%- if orari or contatti or documento %}
+    <aside class="side">
+      {%- if orari %}
+      <div class="side__card schedule" data-schedule>
+        <h2 class="h4">Orari</h2>
+        <div class="schedule__switch" role="group" aria-label="Stagione">
+          <button type="button" aria-pressed="true" data-season="estate">Da primavera ad autunno</button>
+          <button type="button" aria-pressed="false" data-season="inverno">Inverno</button>
+        </div>
+        <p class="schedule__time"><b data-schedule-time>{{ orari.estate }}</b> dal lunedì al venerdì</p>
+        <ol class="schedule__days" data-estate="{{ orari.estate }}" data-inverno="{{ orari.inverno }}">
+          {%- for g in orari.giorni %}
+          <li><span class="schedule__day">{{ g }}</span><span class="schedule__bar"><b></b></span></li>
+          {%- endfor %}
+        </ol>
+        <p class="schedule__scale" aria-hidden="true"><span>14</span><span>16</span><span>18</span><span>20</span></p>
+        <p class="side__note">{{ orari.luogo }}</p>
+      </div>
+      {%- endif %}
+      {%- if contatti %}
+      <div class="side__card">
+        <h2 class="h4">Contatti</h2>
+        <ul class="contacts">
+          {%- for c in contatti %}<li><b>{{ c.nome }}</b><a href="tel:+39{{ c.telefono | replace(' ', '') }}">{{ c.telefono }}</a></li>{% endfor %}
+        </ul>
+      </div>
+      {%- endif %}
+      {%- if documento %}
+      <a class="side__card doc" href="{{ documento.file }}" download>
+        <span class="doc__icon" aria-hidden="true">PDF</span>
+        <span><b>{{ documento.titolo }}</b>Scarica il documento ufficiale</span>
+      </a>
+      {%- endif %}
+      <div class="side__card side__card--blue">
+        <h2 class="h4">Scrivici</h2>
+        <p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+        <p class="side__note">{{ site.indirizzo.luogo }} · {{ site.indirizzo.via }}, {{ site.indirizzo.citta }}</p>
+      </div>
+    </aside>
+    {%- endif %}
+  </div>
+</div>

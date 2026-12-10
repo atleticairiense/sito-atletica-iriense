@@ -1,0 +1,44 @@
+{%- macro attivo(url) -%}{% if page.url and (page.url == url or (url != "/" and page.url.startsWith(url))) %} aria-current="page"{% endif %}{%- endmacro -%}
+<header class="hdr" data-hdr>
+  <div class="wrap hdr__in">
+    <a class="brand" href="/" aria-label="{{ site.nome }} — pagina iniziale">
+      <img eleventy:ignore class="brand__logo" src="/assets/img/logo-iriense.png" width="44" height="44" alt="">
+      <span class="brand__txt"><b>Iriense</b><small>Atletica · Voghera</small></span>
+    </a>
+    <nav class="nav" aria-label="Menu principale">
+      <ul class="nav__list">
+        {%- for voce in menu %}
+        <li class="nav__item{% if voce.sotto %} has-sub{% endif %}">
+          <a class="nav__link" href="{{ voce.url }}"{{ attivo(voce.url) }}>{{ voce.titolo }}</a>
+          {%- if voce.sotto %}
+          <button class="nav__sub-btn" aria-expanded="false" aria-label="Apri il sottomenu {{ voce.titolo }}"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.5 6 8l4-3.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+          <ul class="nav__sub">
+            {%- for s in voce.sotto %}<li><a href="{{ s.url }}"{{ attivo(s.url) }}>{{ s.titolo }}</a></li>{% endfor %}
+          </ul>
+          {%- endif %}
+        </li>
+        {%- endfor %}
+      </ul>
+    </nav>
+    <a class="btn btn--blue btn--sm hdr__cta" href="/corsi/#trova">Trova il corso</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu-mobile"><span class="burger__lines" aria-hidden="true"></span><span class="burger__txt">Menu</span></button>
+  </div>
+  <div class="mmenu" id="menu-mobile" hidden>
+    <nav aria-label="Menu mobile">
+      <ol class="mmenu__list">
+        <li><a href="/"><span>1</span>Home</a></li>
+        {%- set n = 1 %}
+        {%- for voce in menu %}{% set n = n + 1 %}
+        <li><a href="{{ voce.url }}"><span>{{ n }}</span>{{ voce.titolo }}</a>
+          {%- if voce.sotto %}<ul>{% for s in voce.sotto %}{% if s.url != voce.url %}<li><a href="{{ s.url }}">{{ s.titolo }}</a></li>{% endif %}{% endfor %}</ul>{% endif %}
+        </li>
+        {%- endfor %}
+      </ol>
+    </nav>
+    <div class="mmenu__foot">
+      <a class="btn btn--tartan" href="/corsi/#trova">Trova il corso giusto</a>
+      <p><a href="mailto:{{ site.email }}">{{ site.email }}</a><br>{{ site.indirizzo.luogo }}, {{ site.indirizzo.via }} · {{ site.indirizzo.citta }}</p>
+      <p class="mmenu__social"><a href="{{ site.social.instagram }}" target="_blank" rel="noopener">Instagram</a><a href="{{ site.social.facebook }}" target="_blank" rel="noopener">Facebook</a></p>
+    </div>
+  </div>
+</header>

@@ -1,0 +1,7 @@
+---
+title: "LUDOVICA PILLA FA IL BIS"
+date: '2017-05-20T20:29'
+categorie: ["Giovanile"]
+vecchio_link: "https://iriense.wordpress.com/2017/05/20/ludovica-pilla-fa-il-bis/"
+---
+![](/uploads/wp/2017/05/img-20170520-wa0006.jpg) Ancora un titolo provinciale ai campionati giovanili di atletica leggera che si sono svolti a Vigevano con Ludovica Pilla che sulla distanza dei m. 300 ad ostacoli ha vinto la gara con il tempo di 53″50 ottimo se si pensa che è la prima volta che li ha corsi e che si è avvicinata di molto al record vogherese in questa specialità. Nelle gare di velocità Kimberly Zella è salita sul secondo gradino del podio con 10″92 sui m. 80, buone le prestazioni delle compagne di squadra Giulia Adamanti e Zoe Russo, che poi ha corso i m. 1000 sotto i quattro minuti. In campo maschile un altro secondo posto sui m. 80 con Mattia Di Cunto che ha ottenuto 10″52 ed al terzo posto Riccardo Nava con![](/uploads/wp/2017/05/img-20170520-wa0009.jpg) 10″64. Nella categoria ragazze ancora un primato personale e secondo posto sui m. 60 ad ostacoli per Agnese Pilla con il tempo di 10″46, terza nel salto in alto Cecilia Tagliabue con m. 1,28 e primato personale per Giada Manto sui m. 1000 con 3’51″42; tra i maschi della stessa categoria Pietro Guerra si migliora sui m. 1000 e si classifica secondo con 3’24″88 poco dietro Sacha Gardella con 3’32″58 e sui quattro minuti Giulio Albasi e Martino Tosca, mentre nella velocità Lorenzo Dorsa ha fatto fermare i cronometri sul tempo di 9″06 che lo piazza al terzo posto.

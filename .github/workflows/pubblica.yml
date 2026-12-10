@@ -1,0 +1,124 @@
+# Pubblica il sito ogni volta che qualcuno salva una modifica.
+# Non serve toccare questo file.
+#
+# Dove va online il sito?
+# - Se nelle impostazioni del progetto su GitHub ci sono i due "segreti"
+#   CLOUDFLARE_API_TOKEN e CLOUDFLARE_ACCOUNT_ID → il sito va su Cloudflare
+#   (consigliato: traffico illimitato e gratuito).
+# - Altrimenti → il sito va su GitHub Pages.
+# La guida PDF spiega passo passo come attivare Cloudflare.
+name: Pubblica il sito
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pubblica
+  cancel-in-progress: true
+
+jobs:
+  costruisci:
+    runs-on: ubuntu-latest
+    outputs:
+      dove: ${{ steps.dove.outputs.dove }}
+    steps:
+      - name: Scarica i file del sito
+        uses: actions/checkout@v4
+
+      - name: Scegli dove pubblicare
+        id: dove
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -n "$CF_TOKEN" ] && [ -n "$CF_ACCOUNT" ]; then
+            echo "dove=cloudflare" >> "$GITHUB_OUTPUT"
+            echo "Il sito verrà pubblicato su Cloudflare."
+          else
+            echo "dove=github" >> "$GITHUB_OUTPUT"
+            echo "Il sito verrà pubblicato su GitHub Pages."
+          fi
+
+      - name: Prepara Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Installa gli strumenti
+        run: npm ci
+
+      - name: Alleggerisci le foto appena caricate
+        run: node scripts/ottimizza-foto.mjs
+
+      - name: Salva le foto alleggerite
+        run: |
+          if [ -n "$(git status --porcelain src/uploads)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add src/uploads
+            git commit -m "Foto alleggerite automaticamente"
+            git push || echo "Non è stato possibile salvare le foto alleggerite (verranno ottimizzate alla prossima pubblicazione)."
+          fi
+
+      - name: Recupera le immagini già pronte
+        uses: actions/cache@v4
+        with:
+          path: _site/img
+          key: immagini-${{ github.run_id }}
+          restore-keys: immagini-
+
+      - name: Configura GitHub Pages
+        id: pages
+        if: steps.dove.outputs.dove == 'github'
+        uses: actions/configure-pages@v5
+
+      - name: Costruisci il sito
+        run: |
+          if [ "${{ steps.dove.outputs.dove }}" = "github" ]; then
+            export SITE_URL="${{ steps.pages.outputs.base_url }}"
+            npx @11ty/eleventy --pathprefix="${{ steps.pages.outputs.base_path }}/"
+          else
+            # Su Cloudflare l'indirizzo del sito è quello scritto in
+            # Pages CMS → Impostazioni del sito → Indirizzo del sito.
+            npx @11ty/eleventy
+          fi
+
+      - name: Togli le immagini non più usate
+        run: node scripts/pulisci-immagini.mjs
+
+      - name: Prepara la ricerca negli articoli
+        run: npx pagefind --site _site
+
+      - name: Metti online su Cloudflare
+        if: steps.dove.outputs.dove == 'cloudflare'
+        run: npx --yes wrangler@4 deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          WRANGLER_SEND_METRICS: "false"
+
+      - name: Carica il sito per GitHub Pages
+        if: steps.dove.outputs.dove == 'github'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  pubblica-github:
+    needs: costruisci
+    if: needs.costruisci.outputs.dove == 'github'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Metti online su GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

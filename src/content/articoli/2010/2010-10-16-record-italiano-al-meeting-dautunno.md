@@ -1,0 +1,7 @@
+---
+title: "Record italiano al Meeting d’Autunno"
+date: '2010-10-16T17:19'
+categorie: ["Giovanile"]
+vecchio_link: "https://iriense.wordpress.com/2010/10/16/record-italiano-al-meeting-dautunno/"
+---
+Serena Monachino dell’Easy Speed 2000 di Bergamo, allenata da Riccardo Longinari ha stabilito, nel corso del Meeting d’autunno che si è svolto al Campo Giovani di Voghera sabato 16 ottobre e che ha chiuso l’attività in pista dell’atletica pavese, la miglior prestazione italiana promesse sui m. 500 con il tempo di 1’e 12″, migliorando di oltre un secondo e mezzo il record precedente. Caterina Faravelli, Chiara Paesotto  e Matilde Pusceddu  si sono imposte nelle gare di velocità per la categoria esordienti femminili, nel maschile sono saliti sul podio Nicola Segala, Vittorio Galbiati e Simone Caslotti; tra i giovanissimi si sono rivelati tra i più rapidi  Irene Zavaglia Domitilla Faglia, Riccardo Andrini e Oscar Carazza. Sui m. 60 ragazze secondo posto per Giorgia Faravelli, che poi ha vinto i m. 500 e terza Alessia Piacentini; tre i maschi anche Riccardo Terziani si è classificato secondo. Per la categoria cadetti sui m. 80 Francesco Masino ha vinto la sua serie, secondo Riccardo Gatti, mentre Daniele Segala si è imposto sui m. 500 e Fausto Capelli sui m. 1000. Dalla prossima settimana i corsi dei Centri d’Avviamento allo Sport si trasferiranno per il periodo invernale presso la palestra di Via Aldo Moro sotto al guida delle Proff.sse Barbara Volpini e Federica Strada.

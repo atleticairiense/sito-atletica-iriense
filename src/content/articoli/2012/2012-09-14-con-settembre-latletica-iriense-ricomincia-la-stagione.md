@@ -1,0 +1,12 @@
+---
+title: "Con settembre l’Atletica Iriense Voghera ricomincia a gareggiare"
+date: '2012-09-14T14:23'
+categorie: ["Giovanile"]
+vecchio_link: "https://iriense.wordpress.com/2012/09/14/con-settembre-latletica-iriense-ricomincia-la-stagione/"
+---
+![](/uploads/wp/2012/09/2012scuescuivrea.jpg)Ad Ivrea sabato scorso i ragazzi dell’Atletica Iriense Voghera hanno ripreso le competizioni su pista in un meeting interregionale . Il miglior piazzamento è stato ottenuto dal cadetto Alberto Scuescun sui m. 300  dove è salito sul secondo gradino del podio con il tempo di 41″16, dopo una prima parte della gara molto tirata alla ricerca della prestazione ed un finale corso sulla difensiva. Nella categoria assoluta sui m. 200 Luca Operato, dopo una curva velocissima, ha chiuso in 24″16, seguito da Andrea Censurini con 24″14. Marco Polidori ha vinto la sua batteria con 24″22 correndo fortissimo la prima parte di gara e chiudendo il rettilineo senza avversar i che potessero impensierirlo. Il vento contrario ha disturbato le prestazioni degli atleti.
+
+![](/uploads/wp/2012/09/2012novivelocisti.jpg)Martedì a Novi Ligure, in un meeting regionale piemontese, vittorie e podi per gli iriensini che hanno gareggiato. Sui m. 100 del settore assoluto podio tutto vogherese con Marco Polidori che è salito sul gradino più alto con il tempo di 11″6, secondo Luca Vignati, al rientro dopo due anni in una gara FIDAL e miglior allievo sulla distanza, con 11″7, terzo Luca Operato, vincitore della sua serie, con 11″7, a seguire Marco Gualco con 11″9 e Matteo Orgiu con 12″2. Secondo posto sui m. 400 per Andrea Censurini che ha chiuso la fatica del giro di pista con il tempo di 52″8. La categoria cadetti è stata impegnata in un triathlon dove ogni ragazzo ha dovuto cimentarsi su tre prove. Matteo Bascapè, che lo scorso anno ha vinto la finale provinciale studentesca delle scuole medie nella prova di velocità di Pavia, ha vinto la gara dei m. 80 con l’ottima prestazione di 9″4, ha saltato m. 1,40 nell’alto ed ottenuto 1’52″20 sui m. 600, secondo nella classifica generale del triathlon con punti 1340; Matteo Vegezzi ha vinto la prova di salto in alto con m. 1,45, ha corso i m. 80 in 9″9 ed i m. 600 in 1’51″57, terzo nella classifica delle prove multiple con punti 1220; Alberto Scuescun è arrivato secondo sui m. 600 con il tempo di 1’42″95, m. 1,25 nel salto in alto e 10″2 sui m. 80 e quarto nella classifica del triathlon con punti 1157.
+
+![Lato B a Novi](/uploads/wp/2012/09/2012latob.jpg)
+*Lato B a Novi*

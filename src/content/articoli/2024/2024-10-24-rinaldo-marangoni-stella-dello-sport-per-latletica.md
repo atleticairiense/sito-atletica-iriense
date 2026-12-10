@@ -1,0 +1,9 @@
+---
+title: "Rinaldo Marangoni stella dello sport per l’atletica"
+date: '2024-10-24T20:30'
+categorie: ["Amatori"]
+vecchio_link: "https://iriense.wordpress.com/2024/10/24/rinaldo-marangoni-stella-dello-sport-per-latletica/"
+---
+Centottanta atleti di undici discipline sono stati i protagonisti della manifestazione “Stelle dello sport vogherese”. L’evento, voluto dall’Assessore allo Sport Giuseppe Giovanetti, è stato organizzato dall’Amministrazione Comunale per premiare sul palco del teatro San Rocco atleti, giovanissimi e meno giovani, che hanno ottenuto il podio e risultati di rilievo in competizioni nazionali e internazionali. Rinaldo Marangoni ha rappresentato l’atletica leggera. Un premio meritatissimo, un Oscar alla carriera sportiva. Una medaglia tra le tante che brillano nel suo palmares, vinte in oltre vent’anni di attività agonistica. Calciatore di buon livello in gioventù, il dottor Marangoni è stato medico di base a Montebello della Battaglia per 38 anni, fino al 2016. Avvicinatosi all’atletica, si è dedicato alla corsa di velocità, come tesserato dell’Atletica Iriense. Negli ultimi anni ha partecipato a numerose gare su pista. Il “dottor sprint” ha partecipato dal 2011 a varie edizioni dei Campionati Mondiali della Sanità con ottime prestazioni dai 100 ai 400 metri, classificandosi sempre nelle prime posizioni. In Croazia e a Las Palmas nelle Canarie è sempre andato in medaglia. Nell’ultima edizione dei Medigames 2024 di Saint Tropez ha conquistato tre medaglie, oro, argento e bronzo, nella velocità della categoria over 75. L’oro l’ha vinto nei m 100 con il tempo di 18”77. Nei m 200, si è classificato al terzo posto con un crono di 44”32 e nei m 800 è salito sul secondo gradino del podio con il tempo di 4’23”3.
+
+![](/uploads/wp/2024/10/024-ott-marangoni-premiaz.jpg)

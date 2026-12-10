@@ -1,0 +1,7 @@
+---
+title: "QUINTO POSTO DELLA 4X400 AI CAMPIONATI REGIONALI ALLIEVI"
+date: '2017-09-18T14:18'
+categorie: ["Giovanile"]
+vecchio_link: "https://iriense.wordpress.com/2017/09/18/quinto-posto-della-4x400-ai-campionati-regionali-allievi/"
+---
+![](/uploads/wp/2017/09/20170917_1755330_resized.jpg)Nel corso della seconda giornata dei campionati regionali di atletica leggera della categoria allievi che sono stati organizzati domenica a Bergamo la staffetta 4×400 dell’Iriense Voghera si è classificata al quinto posto in Lombardia. Bartolomeo Pescador in prima frazione, Pablo Suescun in seconda, Alessandro Draghi in terza e Simone Bin in ultima hanno terminato la staffetta del miglio in 3’45″75, vicinissimi al record sociale di categoria e con un miglioramento di oltre cinque secondi ![](/uploads/wp/2017/09/20170917_183130_resized.jpg)rispetto ai campionati provinciali di primavera. Positivissimo l’undicesimo posto di Luca Moretti nel salto triplo che con m. 11,74 ha migliorato il suo primato personale ed ottenuto una prestazione che dimostra le sue qualità di forza elastica. Sui m. 200 Sara Paesotto è stata disturbata dal correre in prima corsia che non permette di ottenere in curva un’elevata velocità ed ha terminato la gara in 27″79, sulla stessa distanza primato personale per Bartolomeo Pescador che ha corso in 24″58 con una prima parte di gara interpretata ad elevata velocità ed un po’ di fatica sul finale.  A Binasco Bianca Visconti, Sofia Tosi e Marcello Costante hanno ben figurato sui m. 400, in gara anche l’inossidabile Simona Viola sui m. 1500.

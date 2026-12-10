@@ -1,0 +1,29 @@
+{
+  "heroFoto": "/uploads/wp/2023/10/023-ott-autunno-start-m-60.jpg",
+  "heroAlt": "Partenza dei ragazzi dell’Iriense nei 60 metri al Meeting d’Autunno del Campo Giovani",
+  "heroTesto": "Corsi per bambini e ragazzi, settore giovanile, assoluto e amatori. Ci alleniamo tutti i giorni al Campo Giovani di Voghera.",
+  "chiSiamo": "L’Atletica Iriense nasce dalla sezione di atletica della Società Ginnastica Iriense e dal 1955 è affiliata alla Federazione. Oggi riunisce bambini dei corsi di avviamento, giovani agonisti, assoluti e master: una sola maglia, dalle prime corse sul prato ai Campionati Italiani.",
+  "fotoChiSiamo": [
+    "/uploads/wp/2026/06/026-giu13-pc-gruppo-jump.jpg",
+    "/uploads/wp/2012/08/inaugurazione.jpg",
+    "/uploads/wp/2025/07/025-giu-rieti-edo-ostacolo.jpg"
+  ],
+  "recordInVetrina": [
+    {
+      "specialita": "100 m",
+      "sesso": "M"
+    },
+    {
+      "specialita": "100 m",
+      "sesso": "F"
+    },
+    {
+      "specialita": "400 m",
+      "sesso": "M"
+    },
+    {
+      "specialita": "3000 m siepi",
+      "sesso": "M"
+    }
+  ]
+}

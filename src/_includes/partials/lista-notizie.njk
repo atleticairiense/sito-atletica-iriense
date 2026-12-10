@@ -1,0 +1,47 @@
+<section class="page-head page-head--news">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Percorso"><a href="/">Home</a><span aria-hidden="true">/</span>{% if titoloLista != "Notizie" %}<a href="/notizie/">Notizie</a>{% else %}<span>Notizie</span>{% endif %}</nav>
+    <h1 class="page-title">{{ titoloLista }}</h1>
+    <p class="page-lead">{{ totale }} articoli{% if pagineTot > 1 %} · pagina {{ paginaN }} di {{ pagineTot }}{% endif %}</p>
+    <div class="search" id="cerca" data-search>
+      <label class="sr-only" for="cerca-input">Cerca negli articoli</label>
+      <div class="search__box">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input id="cerca-input" type="search" placeholder="Cerca un atleta, una gara, una città…" autocomplete="off" data-search-input>
+      </div>
+      <div class="search__results" data-search-results aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<nav class="chips wrap" aria-label="Categorie">
+  <a class="chip" href="/notizie/"{% if not catAttiva and not annoAttivo %} aria-current="page"{% endif %}>Tutte</a>
+  {%- for c in elencoCategorie %}
+  {%- set n = (collections.pagineCategorie | dove("nome", c) | first) %}
+  {%- if n and n.totale > 0 %}<a class="chip" href="/notizie/categoria/{{ c | catSlug }}/"{% if catAttiva == c %} aria-current="page"{% endif %}>{{ c }} <span>{{ n.totale }}</span></a>{% endif %}
+  {%- endfor %}
+</nav>
+
+<section class="sec sec--tight">
+  <div class="wrap">
+    <div class="cards-grid">
+      {%- for post in articoli %}{% set grande = false %}{% set eager = loop.index <= 3 %}{% include "partials/card.njk" %}{% endfor %}
+    </div>
+    {%- if pagineTot > 1 %}
+    <nav class="pager" aria-label="Pagine">
+      {%- if paginaN > 1 %}<a class="btn btn--line" href="{{ baseUrl }}{% if paginaN > 2 %}pagina/{{ paginaN - 1 }}/{% endif %}">← Più recenti</a>{% endif %}
+      <span class="pager__info">Pagina {{ paginaN }} di {{ pagineTot }}</span>
+      {%- if paginaN < pagineTot %}<a class="btn btn--blue" href="{{ baseUrl }}pagina/{{ paginaN + 1 }}/">Meno recenti →</a>{% endif %}
+    </nav>
+    {%- endif %}
+  </div>
+</section>
+
+<section class="sec sec--tight archive-years" aria-labelledby="arch-title">
+  <div class="wrap">
+    <h2 class="h3" id="arch-title">Archivio per anno</h2>
+    <ul class="years">
+      {%- for g in collections.anni %}<li><a href="/notizie/anno/{{ g.anno }}/"{% if annoAttivo == g.anno %} aria-current="page"{% endif %}><b>{{ g.anno }}</b><span>{{ g.articoli.length }}</span></a></li>{% endfor %}
+    </ul>
+  </div>
+</section>

@@ -1,0 +1,7 @@
+---
+title: "LUDOVICA PILLA FA SUO ANCHE IL RECORD VOGHERESE DEI 400 HS"
+date: '2020-07-23T22:24'
+categorie: ["Assoluti","Giovanile"]
+vecchio_link: "https://iriense.wordpress.com/2020/07/23/ludovica-pilla-fa-suo-anche-il-record-vogherese-dei-400-hs/"
+---
+![](/uploads/wp/2020/07/img_20200723_190016.jpg)Nella manifestazione interregionale di atletica leggera di Alessandria Ludovica Pilla conferma il suo feeling sul giro di pista e fa suo il record vogherese dei metri 400 ad ostacoli con il tempo di 1’08’39 che resisteva da oltre trent’anni ed apparteneva a Laura Legora. Ludovica pur non trovando la giusta ritmica tra le barriere, ne ha superate sette su dieci con l’arto inferiore meno abile, ha trovato la grinta e la determinazione per vincere la gara, migliorare un record storico ed ottenere un altro pass per i campionati italiani allievi previsti ai primi di settembre a Rieti. In gara anche Cecilia Tagliabue, al primo anno nella categoria allieve, che ritocca il suo primato sulla distanza di sette decimi chiudendo in 1’12″48. Ottima prestazione per la cadetta Agnese Pilla che ha tolto alla sorella Ludovica il record vogherese di categoria sui m. 300 con il tempo di 43″20, con un passaggio molto veloce ai m. 200 per poi resistere alla fatica sul rettilineo finale. In campo maschile sui m. 200 Eric Martines ed Alberto Casareale hanno confermato i loro progressi sulla distanza terminando rispettivamente in 23″79 e 24″59 vicinissimi al loro record personale su questa distanza.

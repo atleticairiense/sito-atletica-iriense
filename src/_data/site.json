@@ -1,0 +1,55 @@
+{
+  "nome": "Atletica Iriense Voghera",
+  "nomeBreve": "Atletica Iriense",
+  "ragioneSociale": "A.S.D. Atletica Iriense Voghera",
+  "motto": "Corri, salta, lancia!",
+  "descrizione": "Società di atletica leggera di Voghera (PV) dal 1955: corsi per bambini e ragazzi, settore giovanile, assoluto e amatori al Campo Giovani di via Barbieri.",
+  "url": "https://www.atleticairiense.workers.dev",
+  "email": "atleticairiense@gmail.com",
+  "emailFidal": "PV245@fidal.it",
+  "telefono": "0383 642215",
+  "indirizzo": {
+    "luogo": "Campo Giovani",
+    "via": "Via Luigi Barbieri, 182",
+    "cap": "27058",
+    "citta": "Voghera",
+    "provincia": "PV",
+    "regione": "Lombardia",
+    "lat": 44.97569,
+    "lng": 8.99632
+  },
+  "mappa": "https://www.google.com/maps/search/?api=1&query=Campo+Giovani+Via+Luigi+Barbieri+182+Voghera",
+  "indicazioni": "https://www.google.com/maps/dir/?api=1&destination=Campo+Giovani+Via+Luigi+Barbieri+182+27058+Voghera+PV",
+  "social": {
+    "instagram": "https://www.instagram.com/atletica_iriense_voghera/",
+    "instagramNome": "@atletica_iriense_voghera",
+    "facebook": "https://www.facebook.com/atleticairiense/",
+    "facebookNome": "Atletica Iriense"
+  },
+  "fidal": {
+    "codice": "PV245",
+    "pagina": "https://www.fidal.it/societa/ATL--IRIENSE-VOGHERA/PV245",
+    "atleti": 181,
+    "uomini": 116,
+    "donne": 65,
+    "aggiornato": "dicembre 2026"
+  },
+  "presidente": "Lorenzo Somenzini",
+  "direttoreTecnico": "Barbara Volpini",
+  "radici": 1895,
+  "fondazioneFederale": 1955,
+  "googleVerification": "",
+  "goatcounter": "",
+  "cloudflareAnalytics": "",
+  "nascondiDaGoogle": false,
+  "collegamenti": [
+    { "nome": "FIDAL – I nostri atleti", "url": "https://www.fidal.it/societa/ATL--IRIENSE-VOGHERA/PV245" },
+    { "nome": "FIDAL", "url": "https://www.fidal.it/" },
+    { "nome": "FIDAL Lombardia", "url": "https://www.fidal-lombardia.it/" },
+    { "nome": "FIDAL Pavia", "url": "http://www.fidalpavia.it/" },
+    { "nome": "CONI", "url": "https://www.coni.it/" },
+    { "nome": "World Athletics (ex IAAF)", "url": "https://worldathletics.org/" },
+    { "nome": "USA Track & Field", "url": "https://www.usatf.org/" },
+    { "nome": "NBC Olympics", "url": "https://www.nbcolympics.com/" }
+  ]
+}

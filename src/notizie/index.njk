@@ -1,0 +1,20 @@
+---
+layout: layouts/base.njk
+title: Notizie
+description: "Risultati, gare, corsi e comunicazioni dell'Atletica Iriense Voghera: tutte le notizie dal 2005 a oggi."
+bodyClass: pagina-notizie
+pagination:
+  data: collections.articoli
+  size: 24
+  alias: articoli
+permalink: "notizie/{% if pagination.pageNumber > 0 %}pagina/{{ pagination.pageNumber + 1 }}/{% endif %}index.html"
+eleventyComputed:
+  title: "{% if pagination.pageNumber > 0 %}Notizie · pagina {{ pagination.pageNumber + 1 }}{% else %}Notizie{% endif %}"
+---
+{%- set titoloLista = "Notizie" %}
+{%- set catAttiva = "" %}
+{%- set totale = collections.articoli.length %}
+{%- set paginaN = pagination.pageNumber + 1 %}
+{%- set pagineTot = pagination.pages.length %}
+{%- set baseUrl = "/notizie/" %}
+{% include "partials/lista-notizie.njk" %}

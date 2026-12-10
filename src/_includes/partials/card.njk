@@ -1,0 +1,21 @@
+{#- Scheda articolo. Variabili: post, grande (bool), eager (bool) -#}
+{%- set foto = post | copertina %}
+<article class="card{% if grande %} card--big{% endif %}{% if not foto %} card--nofoto{% endif %}">
+  <a class="card__link" href="{{ post.url }}">
+    <div class="card__media">
+      {%- if foto %}
+      <img src="{{ foto }}" alt="" {% if eager %}loading="eager" fetchpriority="high"{% endif %} sizes="{{ '(min-width: 1100px) 640px, 100vw' if grande else '(min-width: 1100px) 400px, (min-width: 700px) 50vw, 100vw' }}" style="view-transition-name: foto-{{ post.page.fileSlug | replace('.', '') | truncate(60, true, '') }}">
+      {%- else %}
+      <span class="card__placeholder" aria-hidden="true"><span>{{ post.date | giorno }}</span>{{ post.date | meseBreve }}</span>
+      {%- endif %}
+    </div>
+    <div class="card__body">
+      <p class="card__meta">
+        {%- for c in post.data | categorie %}<span class="bib bib--{{ c | catSlug }}">{{ c }}</span>{% endfor %}
+        <time datetime="{{ post.date | ymd }}">{{ post.date | dataBreve }}</time>
+      </p>
+      <h3 class="card__title"><span>{{ post.data.title | safe }}</span></h3>
+      {%- if grande %}<p class="card__excerpt">{{ post | riassunto(220) }}</p>{% endif %}
+    </div>
+  </a>
+</article>

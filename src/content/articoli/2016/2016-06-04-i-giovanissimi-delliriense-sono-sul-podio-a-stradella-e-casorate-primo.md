@@ -1,0 +1,11 @@
+---
+title: "I GIOVANISSIMI DELL’IRIENSE SONO SUL PODIO A STRADELLA E CASORATE PRIMO"
+date: '2016-06-04T12:58'
+categorie: ["Giovanile"]
+vecchio_link: "https://iriense.wordpress.com/2016/06/04/i-giovanissimi-delliriense-sono-sul-podio-a-stradella-e-casorate-primo/"
+---
+![IMG-20160602-WA0004](/uploads/wp/2016/06/img-20160602-wa0004.jpg)La prima parte della stagione agonistica di atletica leggera della Provincia di Pavia, prima della pausa estiva, si è conclusa per esordienti, ragazzi e cadetti con i meeting giovanili di Stradella e Casorate Primo, appuntamenti molto attesi dai piccoli atleti in quanto si tratta di manifestazioni di biathlon e triathlon che permettono di confrontarsi su differenti specialità del nostro sport (velocità, salti e lanci).  Quest’anno la rappresentativa dell’Iriense Voghera si è classificata al primo posto per quanto riguarda la classifica a punti della società, ottenuta grazie ai risultati e piazzamenti sul podio ed è stata anche premiata con la targa per il 2° Memorial Laura Ferrario![IMG-20160602-WA0001](/uploads/wp/2016/06/img-20160602-wa0001.jpg) in quanto società con il numero maggiore di atleti sul campo. Ben 32 iriensini tra esordienti, ragazzi e cadetti, si sono infatti presentati a questo appuntamento di Casorate Primo diventato ormai una tradizione. Nonostante la manifestazione sia stata ideata per dar spazio ai più giovani, quest’anno si è riscontrato un notevole aumento di partecipazione anche da parte della categoria cadetti che si sono confrontati sulla velocità, salto in alto e getto del peso. Da segnalare tra le cadette gli ottimi salti di ![IMG-20160604-WA0000](/uploads/wp/2016/06/img-20160604-wa0000.jpg)Cecilia Muscarella che, nonostante i guai fisici per problemi ad un ginocchio che non le hanno permesso di allenarsi molto in inverno, ha migliorato il suo primato personale superando l’asticella dell’alto a m. 1,54.
+
+Risultati di Stradella: [http://www.fidalpavia.it/Risultati/2016/20160529\_Stradella.htm](http://www.fidalpavia.it/Risultati/2016/20160529_Stradella.htm)
+
+Risultati di Casorate Primo: [http://www.fidalpavia.it/Risultati/2016/20160602\_Casorate.htm](http://www.fidalpavia.it/Risultati/2016/20160602_Casorate.htm)

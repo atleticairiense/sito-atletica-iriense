@@ -1,0 +1,369 @@
+# =====================================================================
+#  Pannello di redazione (Pages CMS) — Atletica Iriense Voghera
+#  Questo file dice a Pages CMS quali contenuti si possono modificare.
+#  Di solito non serve toccarlo.
+# =====================================================================
+
+media:
+  - name: foto
+    label: Foto e documenti
+    input: src/uploads
+    output: /uploads
+    rename: safe
+    maxsize: 20MB
+    extensions: [jpg, jpeg, png, webp, gif, pdf, doc, docx, xls, xlsx]
+
+settings:
+  content:
+    merge: true
+
+content:
+  # ------------------------------------------------------------------
+  - name: articoli
+    label: Articoli
+    icon: News
+    type: collection
+    path: src/content/articoli
+    filename: "/{year}/{year}-{month}-{day}-{primary}.md"
+    create:
+      label: Nuovo articolo
+    view:
+      fields: [title, date, categorie]
+      primary: title
+      sort: [date, title]
+      search: [title]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Titolo
+        type: string
+        required: true
+        description: "Breve e chiaro, con il nome degli atleti o della gara. Es.: *Tre podi al Cross di Vigevano*"
+      - name: date
+        label: Data di pubblicazione
+        type: date
+        options:
+          time: true
+          format: "yyyy-MM-dd'T'HH:mm"
+      - name: categorie
+        label: Categorie
+        type: select
+        options:
+          multiple: true
+          values: [Giovanile, Assoluti, Amatori, Gare organizzate, Risultati Campo Giovani, Comunicazioni, Seniores, Collaborazioni, Notizie]
+        description: "Scegline una o più. Se non sai quale, usa *Notizie*."
+      - name: copertina
+        label: Foto di copertina
+        type: image
+        options:
+          media: foto
+          path: src/uploads/articoli
+        description: "La foto grande in cima all'articolo e nelle anteprime (anche su WhatsApp e Facebook). Meglio orizzontale."
+      - name: body
+        label: Testo dell'articolo
+        type: rich-text
+        options:
+          media: foto
+      - name: galleria
+        label: Galleria foto
+        type: image
+        options:
+          media: foto
+          path: src/uploads/articoli
+          multiple: { max: 40 }
+        description: "Facoltativa: aggiungi qui altre foto della gara, appariranno in fondo all'articolo come galleria."
+      - name: riassunto
+        label: Riassunto (facoltativo)
+        type: text
+        description: "Una o due frasi per le anteprime e per Google. Se lo lasci vuoto viene preso l'inizio del testo."
+      - name: in_evidenza
+        label: Metti in evidenza nella pagina iniziale
+        type: boolean
+        default: false
+      - name: in_albo
+        label: "Momento da ricordare (appare nella pagina Società)"
+        type: boolean
+        default: false
+      - name: bozza
+        label: "Bozza: non pubblicare ancora"
+        type: boolean
+        default: false
+      - name: fonti
+        label: Pubblicato anche su (giornali)
+        type: object
+        list: true
+        description: "Lo compila da solo il robot che prende gli articoli dai giornali."
+        fields:
+          - { name: nome, label: Giornale, type: string }
+          - { name: url, label: Link all'articolo del giornale, type: string }
+      - { name: importato, label: "Preso in automatico da un giornale", type: boolean }
+
+  # ------------------------------------------------------------------
+  - name: record
+    label: Record sociali
+    icon: Award01
+    type: file
+    path: src/_data/record.json
+    list: true
+    fields:
+      - name: sesso
+        label: Settore
+        type: select
+        required: true
+        options:
+          values:
+            - { value: F, label: Donne }
+            - { value: M, label: Uomini }
+      - name: categoria
+        label: Categoria
+        type: select
+        required: true
+        options:
+          values: [Esordienti, Ragazzi, Cadetti, Allievi, Assoluti, Indoor]
+      - name: specialita
+        label: Specialità
+        type: string
+        required: true
+        description: "Es.: *100 m*, *Salto in lungo*, *4×100 m*"
+      - name: prestazione
+        label: Prestazione
+        type: string
+        description: "Tempi con ’ e ″ (es. *2’22″08*), misure con la virgola (es. *5,40 m*). Vuoto = record da stabilire."
+      - name: atleta
+        label: Atleta (Cognome Nome) o staffettisti
+        type: string
+      - name: nascita
+        label: Anno di nascita
+        type: string
+      - name: anno
+        label: Anno della prestazione
+        type: string
+      - name: parziali
+        label: Prove multiple (le singole prove)
+        type: string
+      - name: note
+        label: Note
+        type: string
+
+  # ------------------------------------------------------------------
+  - name: corsi
+    label: Corsi bambini e ragazzi
+    icon: Baby01
+    type: file
+    path: src/_data/corsi.json
+    fields:
+      - { name: stagione, label: Stagione, type: string, description: "Es.: *2027-2028*" }
+      - { name: titolo, label: Titolo pagina, type: string }
+      - { name: annuncio, label: Annuncio di inizio corsi, type: text }
+      - { name: locandina, label: Locandina dei corsi, type: image, options: { media: foto } }
+      - { name: benvenuti, label: Testo di benvenuto, type: text }
+      - name: gruppi
+        label: Gruppi
+        type: object
+        list: true
+        fields:
+          - { name: tecnico, label: Istruttore, type: string }
+          - { name: annoDa, label: Nati dal, type: number }
+          - { name: annoA, label: Nati fino al, type: number }
+          - { name: quando, label: Giorni e orari, type: string }
+          - { name: dove, label: Dove, type: string }
+      - { name: nota, label: Nota finale, type: string }
+
+  # ------------------------------------------------------------------
+  - name: eventi
+    label: Gare organizzate
+    icon: Calendar03
+    type: file
+    path: src/_data/eventi.json
+    list: true
+    fields:
+      - { name: titolo, label: Nome della gara, type: string, required: true }
+      - name: periodo
+        label: Mese
+        type: select
+        options:
+          values: [Gennaio, Febbraio, Marzo, Aprile, Maggio, Giugno, Luglio, Agosto, Settembre, Ottobre, Novembre, Dicembre]
+      - { name: data, label: Data dell'ultima edizione, type: date, options: { format: "yyyy-MM-dd" } }
+      - { name: luogo, label: Luogo, type: string }
+      - name: tipo
+        label: Tipo
+        type: select
+        options:
+          values: [Pista, Cross, Strada, Altro]
+      - { name: descrizione, label: Descrizione, type: text }
+      - { name: link, label: "Link all'articolo (es. /notizie/2027/02/28/...)", type: string }
+
+  # ------------------------------------------------------------------
+  - name: staff
+    label: Squadre e staff
+    icon: UserGroup
+    type: file
+    path: src/_data/staff.json
+    fields:
+      - name: dirigenti
+        label: Dirigenti
+        type: object
+        list: true
+        fields:
+          - { name: ruolo, label: Ruolo, type: string }
+          - { name: nome, label: Nome e cognome, type: string }
+          - { name: foto, label: Foto, type: image, options: { media: foto } }
+      - name: allenatori
+        label: Allenatori settore agonistico
+        type: object
+        list: true
+        fields:
+          - { name: nome, label: Nome, type: string }
+          - { name: settore, label: Settore, type: string }
+      - { name: istruttori, label: Istruttori corsi giovanili, type: string, list: true }
+      - name: amatori
+        label: Referenti amatori
+        type: object
+        list: true
+        fields:
+          - { name: nome, label: Nome, type: string }
+          - { name: telefono, label: Telefono, type: string }
+      - name: gruppi
+        label: Foto dei gruppi
+        type: object
+        list: true
+        fields:
+          - { name: nome, label: Nome del gruppo, type: string }
+          - { name: descrizione, label: Descrizione, type: string }
+          - { name: foto, label: Foto, type: image, options: { media: foto } }
+
+  # ------------------------------------------------------------------
+  - name: home
+    label: Pagina iniziale
+    icon: Home01
+    type: file
+    path: src/_data/home.json
+    fields:
+      - { name: heroFoto, label: Foto grande iniziale, type: image, options: { media: foto }, description: "Orizzontale, di buona qualità, con atleti in azione." }
+      - { name: heroAlt, label: Descrizione della foto (per non vedenti e Google), type: string }
+      - { name: heroTesto, label: Testo sotto il titolo, type: text }
+      - { name: chiSiamo, label: Testo "Al Campo Giovani dal 1955", type: text }
+      - { name: fotoChiSiamo, label: Tre foto della sezione chi siamo, type: image, options: { media: foto, multiple: { max: 3 } } }
+      - name: recordInVetrina
+        label: Record assoluti in vetrina (4)
+        type: object
+        list: { max: 4 }
+        fields:
+          - { name: specialita, label: Specialità (scritta come nei record), type: string }
+          - name: sesso
+            label: Settore
+            type: select
+            options:
+              values:
+                - { value: F, label: Donne }
+                - { value: M, label: Uomini }
+
+  # ------------------------------------------------------------------
+  - name: storia
+    label: Storia
+    icon: Clock01
+    type: file
+    path: src/_data/storia.json
+    fields:
+      - { name: intro, label: Introduzione, type: text }
+      - name: capitoli
+        label: Tappe
+        type: object
+        list: true
+        fields:
+          - { name: anno, label: Anno o periodo, type: string }
+          - { name: titolo, label: Titolo, type: string }
+          - { name: testo, label: Testo, type: text }
+      - { name: titoloGalleria, label: Titolo galleria, type: string }
+      - name: galleria
+        label: Foto storiche
+        type: object
+        list: true
+        fields:
+          - { name: foto, label: Foto, type: image, options: { media: foto } }
+          - { name: didascalia, label: Didascalia, type: string }
+
+  # ------------------------------------------------------------------
+  - name: pagine
+    label: Altre pagine
+    icon: File01
+    type: collection
+    path: src/content/pagine
+    operations:
+      create: false
+      delete: false
+      rename: false
+    view:
+      fields: [title]
+    fields:
+      - { name: title, label: Titolo, type: string, required: true }
+      - { name: intro, label: Frase introduttiva, type: text }
+      - { name: description, label: Descrizione per Google, type: text }
+      - { name: copertina, label: Foto in testata, type: image, options: { media: foto } }
+      - { name: body, label: Testo, type: rich-text, options: { media: foto } }
+
+  # ------------------------------------------------------------------
+  - name: atletica
+    label: Scopri l'atletica (domande e glossario)
+    icon: HelpCircle
+    type: file
+    path: src/_data/atletica.json
+    fields:
+      - name: faq
+        label: Domande frequenti
+        type: object
+        list: true
+        fields:
+          - { name: domanda, label: Domanda, type: string }
+          - { name: risposta, label: Risposta (si può usare HTML semplice), type: text }
+      - name: glossario
+        label: Glossario
+        type: object
+        list: true
+        fields:
+          - { name: termine, label: Termine, type: string }
+          - { name: definizione, label: Definizione, type: text }
+
+  # ------------------------------------------------------------------
+  - name: impostazioni
+    label: Impostazioni del sito
+    icon: Settings01
+    type: file
+    path: src/_data/site.json
+    fields:
+      - { name: url, label: Indirizzo del sito, type: string, description: "L'indirizzo completo con cui si apre il sito, per esempio https://www.atleticairiense.it oppure https://www.atleticairiense.workers.dev. Serve a Google: cambialo solo se cambia l'indirizzo." }
+      - { name: nome, label: Nome della società, type: string }
+      - { name: motto, label: Motto, type: string }
+      - { name: descrizione, label: Descrizione per Google, type: text }
+      - { name: email, label: Email, type: string }
+      - { name: telefono, label: Telefono, type: string }
+      - name: social
+        label: Social
+        type: object
+        fields:
+          - { name: instagram, label: Link Instagram, type: string }
+          - { name: instagramNome, label: Nome Instagram, type: string }
+          - { name: facebook, label: Link Facebook, type: string }
+          - { name: facebookNome, label: Nome Facebook, type: string }
+      - name: fidal
+        label: Dati FIDAL
+        type: object
+        fields:
+          - { name: atleti, label: Atleti tesserati, type: number }
+          - { name: uomini, label: Uomini, type: number }
+          - { name: donne, label: Donne, type: number }
+          - { name: aggiornato, label: Aggiornato a (es. gennaio 2027), type: string }
+      - { name: presidente, label: Presidente, type: string }
+      - { name: googleVerification, label: Codice di verifica Google Search Console, type: string, description: "Solo il codice tra virgolette che Google ti dà nel tag *meta*." }
+      - { name: cloudflareAnalytics, label: "Statistiche Cloudflare (facoltativo): token", type: string, description: "Il codice 'token' che Cloudflare Web Analytics ti mostra. Lascia vuoto se non usi le statistiche." }
+      - { name: nascondiDaGoogle, label: "Sito in prova: nascondi da Google", type: boolean, description: "Spunta finché il sito è in prova (prima dell'ok della società). Dopo l'ok toglila: solo così il sito compare su Google." }
+      - { name: goatcounter, label: "Statistiche GoatCounter (facoltativo): nome scelto", type: string }
+      - name: collegamenti
+        label: Collegamenti utili (piè di pagina)
+        type: object
+        list: true
+        fields:
+          - { name: nome, label: Nome, type: string }
+          - { name: url, label: Indirizzo, type: string }

@@ -1,0 +1,11 @@
+---
+title: "Manuel Guerci fa doppietta nella velocità"
+date: '2011-04-02T22:35'
+categorie: ["Assoluti"]
+vecchio_link: "https://iriense.wordpress.com/2011/04/02/manuel-guerci-fa-doppietta-nella-velocita/"
+---
+Nel corso del Meeting di Primavera, gara di apertura della stagione di atletica leggera su pista per la provincia di Pavia, Manuel Guerci si è imposto sui m. 60 con il tempo di 7″36 e sui m. 150 con 17″08 ed in entrambe le specialità ha migliorato il suo primato personale sulla distanza dimostrando di essere già in buone condizioni di forma in vista degli impegni agonistici di questa stagione. Primati personali anche per lo junior Dominik Lietavec che con 7″48 sui m. 60 e 17″42 sui m. 150 ha corso finalmente sui tempi che da tempo dimostrava di valere in allenamento. Exploit per Luca Operato che ha portato i suoi primati personali sui m. 60 a 7″56 e sui m. 150 a 17″72, tempi di buon rilievo a livello regionale per la categoria allievi, Andrea Censurini ha ottenuto sui m. 60 7″60 e sui m. 150 17″78 e si sono migliorati anche Matteo Orgiu, Marco Gualco e Riccardo Gatti. Le prestazioni sono state positive anche per i fondisti con Nicolò Rovati che si è classifcato quarto assoluto ed ha portato il primato personale portato a 2’47″0 e poco dietro si è migliorato anche Andrea Spina con 2’52″0. In campo femminile Marta Schiavi, mancando la sua gara prediletta il salto con l’asta, ha corso i m. 60 in 9″02.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/sAmGVZ1lhJM" title="Video" loading="lazy" allowfullscreen></iframe></div>
+
+I due giorni di prove multiple che hanno caratterizzato l’ultimo fine settimana di gare d’atletica leggera al Campo Giovani hanno permesso a Marta Schiavi, Alex Petrisor e Michael Rinella nel decathlon, Dominik Lietavec, Andrea Censurini, Nicolò Rovati, Andrea Spina, Marco Gualco e Matteo Orgiu di cimentarsi in questa specialità da superman. I giovani vogheresi galvanizzati dalla pista, dalle pedane di casa e da un tempo clemente hanno dimostrato di avere padronanza tecnica e voglia di misurarsi con tempi e misure migliorando i loro primati nelle diverse gare per raggiungere prestazioni di livello nazionale.![](/uploads/wp/2012/08/octathlon.jpg)

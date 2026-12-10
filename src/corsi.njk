@@ -1,0 +1,80 @@
+---
+layout: layouts/base.njk
+title: Corsi per bambini e ragazzi
+permalink: /corsi/
+description: "Corsi di avviamento all'atletica leggera a Voghera per bambini e ragazzi dai 3 anni: gruppi per anno di nascita, istruttori, giorni e orari al Campo Giovani."
+bodyClass: pagina-corsi
+ogFoto: /uploads/wp/2025/10/planning-corsi-25-26-giovanile.jpg
+---
+<section class="page-head page-head--blue">
+  <div class="wrap page-head__split">
+    <div>
+      <nav class="crumbs" aria-label="Percorso"><a href="/">Home</a><span aria-hidden="true">/</span><span>Corsi</span></nav>
+      <h1 class="page-title">Corsi per bambini e ragazzi</h1>
+      <p class="page-lead">Stagione {{ corsi.stagione }}. Gruppi divisi per anno di nascita, con un istruttore di riferimento per ciascuno.</p>
+    </div>
+    <p class="page-head__badge"><span>Ai vostri posti,</span> <b>pronti… via!</b></p>
+  </div>
+</section>
+
+<section class="sec finder finder--page" id="trova" aria-labelledby="finder-title">
+  <div class="wrap finder__grid">
+    <div class="finder__intro">
+      <h2 class="h2" id="finder-title">Trova il gruppo giusto</h2>
+      <p>Scegli l’anno di nascita di tuo figlio o di tua figlia: vedi subito istruttore, giorni e orari.</p>
+      <p class="finder__note">{{ corsi.nota }}</p>
+    </div>
+    {% include "partials/finder.njk" %}
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="tab-title">
+  <div class="wrap">
+    <div class="sec__head">
+      <h2 class="h2" id="tab-title">Tutti i gruppi della stagione {{ corsi.stagione }}</h2>
+    </div>
+    <div class="table-wrap">
+      <table class="tbl tbl--courses stack">
+        <thead><tr><th scope="col">Anni di nascita</th><th scope="col">Istruttore</th><th scope="col">Quando</th><th scope="col">Dove</th></tr></thead>
+        <tbody>
+          {%- for g in corsi.gruppi %}
+          <tr><td class="tbl__strong">{{ g.annoDa }}{% if g.annoA != g.annoDa %}–{{ g.annoA }}{% endif %}</td><td>{{ g.tecnico }}</td><td>{{ g.quando }}</td><td>{{ g.dove }}</td></tr>
+          {%- endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--paper" aria-labelledby="start-title">
+  <div class="wrap split">
+    <div class="split__text">
+      <h2 class="h2" id="start-title">Ai vostri posti, pronti… via!</h2>
+      <p>{{ corsi.annuncio }}</p>
+      <p>{{ corsi.benvenuti }}</p>
+      <ul class="tags-list">
+        {%- for i in staff.istruttori %}<li>{{ i }}</li>{% endfor %}
+      </ul>
+      <p><a class="btn btn--blue" href="mailto:{{ site.email }}?subject={{ 'Informazioni corsi di atletica' | urlencode }}">Scrivi per informazioni</a></p>
+      <p class="small">Per iscriversi servono domanda di ammissione, certificato medico sportivo e quota: tutti i dettagli sono nel <a href="/regolamento/">regolamento</a>.</p>
+    </div>
+    {%- if corsi.locandina %}
+    <figure class="split__media poster" data-gallery>
+      <img src="{{ corsi.locandina }}" alt="Locandina con il planning dei corsi giovanili" sizes="(min-width: 900px) 45vw, 100vw">
+    </figure>
+    {%- endif %}
+  </div>
+</section>
+
+<section class="sec sec--tight" aria-labelledby="news-corsi">
+  <div class="wrap">
+    <div class="sec__head">
+      <h2 class="h3" id="news-corsi">Ultime notizie dal settore giovanile</h2>
+      <a class="link-arrow" href="/notizie/categoria/giovanile/">Tutte</a>
+    </div>
+    <div class="cards-3">
+      {%- set n = 0 %}
+      {%- for post in collections.articoli %}{% if n < 3 and ("Giovanile" in (post.data | categorie)) %}{% set n = n + 1 %}{% set grande = false %}{% include "partials/card.njk" %}{% endif %}{% endfor %}
+    </div>
+  </div>
+</section>

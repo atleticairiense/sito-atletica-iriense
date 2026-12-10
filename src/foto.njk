@@ -1,0 +1,34 @@
+---
+layout: layouts/base.njk
+pagination:
+  data: collections.anni
+  size: 1
+  alias: gruppo
+permalink: "{% if pagination.pageNumber == 0 %}foto/{% else %}foto/{{ gruppo.anno }}/{% endif %}index.html"
+eleventyComputed:
+  title: "{% if pagination.pageNumber == 0 %}Archivio foto{% else %}Archivio foto {{ gruppo.anno }}{% endif %}"
+  description: "Le foto delle gare, dei corsi e degli eventi dell'Atletica Iriense Voghera, anno per anno ({{ gruppo.anno }})."
+bodyClass: pagina-foto
+---
+<section class="page-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Percorso"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/societa/">Società</a><span aria-hidden="true">/</span><span>Archivio foto</span></nav>
+    <h1 class="page-title">Archivio foto <span class="page-title__year">{{ gruppo.anno }}</span></h1>
+    <p class="page-lead">Tutte le foto pubblicate negli articoli, anno per anno. Tocca una foto per ingrandirla e leggere l’articolo.</p>
+  </div>
+</section>
+<nav class="chips wrap" aria-label="Anni">
+  {%- for g in collections.anni %}<a class="chip" href="/foto/{% if not loop.first %}{{ g.anno }}/{% endif %}"{% if g.anno == gruppo.anno %} aria-current="page"{% endif %}>{{ g.anno }}</a>{% endfor %}
+</nav>
+<section class="sec sec--tight">
+  <div class="wrap">
+    {%- set nFoto = 0 %}
+    <ul class="masonry" data-gallery>
+      {%- for post in gruppo.articoli %}
+      {%- for f in post | tutteLeFoto %}{% if f | esiste %}{% set nFoto = nFoto + 1 %}
+      <li><a href="{{ post.url }}" class="masonry__item"><img src="{{ f }}" alt="{{ post.data.title | striptags }}" sizes="(min-width: 1100px) 280px, (min-width: 600px) 33vw, 50vw" data-caption="{{ post.data.title | striptags }} · {{ post.date | dataIt }}" data-href="{{ post.url }}"></a></li>
+      {%- endif %}{% endfor %}
+      {%- endfor %}
+    </ul>
+  </div>
+</section>

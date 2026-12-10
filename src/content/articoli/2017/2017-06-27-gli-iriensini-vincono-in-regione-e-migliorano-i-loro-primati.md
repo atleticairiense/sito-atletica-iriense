@@ -1,0 +1,7 @@
+---
+title: "GLI IRIENSINI VINCONO IN REGIONE E MIGLIORANO I LORO PRIMATI"
+date: '2017-06-27T15:48'
+categorie: ["Assoluti"]
+vecchio_link: "https://iriense.wordpress.com/2017/06/27/gli-iriensini-vincono-in-regione-e-migliorano-i-loro-primati/"
+---
+Nel corso dei campionati provinciali master organizzati al Campo Sportivo Scolastico di Pavia i nostri atleti sono saliti sul gradino più alto del podio in molte gare. Simone Bin reduce dei campionati italiani allievi ha vinto i m. 100 in 11″44, secondo Bartolomeo Pescador in 12″04 che poi si è imposto nel salto in lungo con la misura di m. 5,67 davanti a Luca Moretti con 5,65 entrambi con il primato personale. In campo femminile Sara Paesotto ha terminato la gara in 13″22, a due centesimi Alessia Milanesi ed a un decimo Sonia Marongiu. Sara Fanetti ha portato a termine il suo primo 1500 metri in 5’46″06 ed alle sue spalle Sofia Tosi con 5’54″28, mentre Stefano Marchese si è imposto in solitario nella prova maschile con 4’23″72. A Cernusco sul Naviglio esordio sul giro di pista per Sara Paesotto che ha chiuso in 1’06″65 e di Bartolomeo Pescador che ha ottenuto 54″41. Ai campionati regionali assoluti di Cinisello Balsamo Luca Fraticola ha portato il suo primato sui m. 800 a 2’17″79. Al meeting giovanile di Cornaredo sesto posto per Kimberly Zella sui m. 80 con il tempo di 11″00. La calura di questi giorni non ha fermato la voglia di migliorarsi nei nostri atleti.

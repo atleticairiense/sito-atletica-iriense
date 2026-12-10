@@ -1,0 +1,59 @@
+# Ogni ora controlla Vogheranews e VogheraSeiTu e pubblica da solo gli articoli
+# sugli atleti dell'Atletica Iriense Voghera (regole in scripts/giornali/filtro.mjs).
+# Non serve toccare questo file. Per lanciarlo subito: Actions › Articoli dai giornali › Run workflow.
+name: Articoli dai giornali
+
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: giornali
+  cancel-in-progress: false
+
+jobs:
+  importa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Scarica i file del sito
+        uses: actions/checkout@v4
+
+      - name: Prepara Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Installa gli strumenti
+        run: npm ci
+
+      - name: Cerca articoli nuovi nei giornali
+        run: node scripts/importa-giornali.mjs
+
+      - name: Salva e pubblica il sito
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(git status --porcelain src/content src/uploads scripts/giornali)" ]; then
+            echo "Niente di nuovo."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/content src/uploads scripts/giornali/stato.json
+          CAMBIATO_SITO=$(git diff --cached --name-only | grep -E '^src/(content|uploads)/' | head -n 1 || true)
+          git commit -m "Articoli dai giornali: $(cat "$RUNNER_TEMP/riepilogo-giornali.txt")"
+          for i in 1 2 3; do
+            git pull --rebase && git push && break
+            sleep 10
+          done
+          # Se sono cambiati articoli o foto, ripubblica il sito
+          if [ -n "$CAMBIATO_SITO" ]; then
+            gh workflow run pubblica.yml --ref main
+          fi

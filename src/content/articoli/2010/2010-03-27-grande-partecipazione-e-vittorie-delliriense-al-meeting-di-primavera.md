@@ -1,0 +1,8 @@
+---
+title: "Grande partecipazione e vittorie dell’Iriense al Meeting di Primavera"
+date: '2010-03-27T17:45'
+categorie: ["Giovanile"]
+vecchio_link: "https://iriense.wordpress.com/2010/03/27/grande-partecipazione-e-vittorie-delliriense-al-meeting-di-primavera/"
+---
+Al Campo Giovani di Voghera, sabato 27 marzo, si è aperta la stagione dell’atletica leggera su pista nella provincia di Pavia. Numerosissima  la partecipazione dei ragazzi dell’Atletica Iriense Voghera, soprattutto gli esordienti, ragazzi delle scuole primarie,  seguiti dalle Prof. Barbara Volpini e Federica Strada, che hanno portato entusiasmo e tanta voglia di competizione. Si sono distinti Chiara Segala, Chiara Girani, Caterina Faravelli  Vittorio Galbiati e Nicola Segala nella velocità sui m. 50,  Erika Bega, Sofia Tosi e Luca Maugeri nel vortex.  Nella categoria ragazze sui m. 60 la gara è stata vinta da Giorgia Faravelli con il tempo di 9”52, sul terzo gradino Serena Masino, nel getto del peso ragazze Alessia Piacentina ha scagliato l’attrezzo più lontano di tutte, seconda Sara Leggio, ancora una vittoria iriensina sui m. 500 con Samuel Ferrari che ha corso in 1’41”55, nella stessa distanza terzo posto tra i cadetti per Francesco Masino.  Sempre tra i cadetti Luca Vignati ha corso i m. 80 in 10”44, secondo tempo di categoria, secondo e terzo gradino del podio sui m. 1000 rispettivamente per Simone Turco e Stefano Marchese, e vittoria di Matteo Leggio nel getto del peso con m. 7,30, secondo Daniele Segala e terzo Francesco Masino.
+Dopo le vacanze di Pasqua tutti i corsi dell’Atletica Iriense Voghera torneranno ad allenarsi al Campo Giovani, dopo l’inverno in palestra, per poter  preparare al meglio le gare dei prossimi mesi

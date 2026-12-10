@@ -1,0 +1,59 @@
+---
+layout: layouts/base.njk
+title: Storia
+permalink: /storia/
+description: "La storia dell'atletica a Voghera: dalla Società Ginnastica Iriense del 1895 all'avvio federale del 1955, la pista del Campo Giovani, i campioni e le gare organizzate."
+bodyClass: pagina-storia
+ogFoto: /uploads/wp/2012/08/inaugurazione.jpg
+---
+<section class="page-head page-head--photo page-head--sepia">
+  <div class="page-head__media"><img src="/uploads/wp/2012/08/inaugurazione.jpg" alt="Inaugurazione del Campo Giovani" loading="eager" fetchpriority="high" sizes="100vw"></div>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Percorso"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/societa/">Società</a><span aria-hidden="true">/</span><span>Storia</span></nav>
+    <h1 class="page-title">Oltre un secolo di atletica a Voghera</h1>
+    <p class="page-lead">{{ storia.intro }}</p>
+  </div>
+</section>
+
+<section class="sec history" aria-label="Le tappe della storia" data-pagefind-body>
+  <div class="wrap history__grid">
+    <nav class="lane" aria-label="Tappe" data-lane>
+      <div class="lane__track" aria-hidden="true"><span class="lane__runner" data-runner></span></div>
+      <ol class="lane__marks">
+        {%- for c in storia.capitoli %}<li><a href="#tappa-{{ loop.index }}" data-mark="{{ loop.index }}">{{ c.anno }}</a></li>{% endfor %}
+      </ol>
+    </nav>
+    <div class="history__chapters">
+      {%- for c in storia.capitoli %}
+      <article class="chapter" id="tappa-{{ loop.index }}" data-chapter="{{ loop.index }}">
+        <p class="chapter__year">{{ c.anno }}</p>
+        <h2 class="chapter__title">{{ c.titolo }}</h2>
+        <div class="chapter__text">{% for par in c.testo.split("\n\n") %}<p>{{ par }}</p>{% endfor %}</div>
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--ink gallery-sec" aria-labelledby="gal-title">
+  <div class="wrap">
+    <h2 class="h2" id="gal-title">{{ storia.titoloGalleria }}</h2>
+    <ul class="photo-wall" data-gallery>
+      {%- for g in storia.galleria %}
+      <li class="photo-wall__item">
+        <figure>
+          <img src="{{ g.foto }}" alt="{{ g.didascalia }}" sizes="(min-width: 1100px) 300px, (min-width: 600px) 33vw, 50vw" data-caption="{{ g.didascalia }}">
+          <figcaption>{{ g.didascalia }}</figcaption>
+        </figure>
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="sec sec--tight">
+  <div class="wrap cta-row">
+    <a class="btn btn--blue" href="/record/">Scopri i record sociali</a>
+    <a class="btn btn--line" href="/societa/">Squadre e staff di oggi</a>
+  </div>
+</section>

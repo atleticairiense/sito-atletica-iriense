@@ -1,0 +1,21 @@
+---
+layout: layouts/base.njk
+bodyClass: pagina-notizie
+pagination:
+  data: collections.anni
+  size: 1
+  alias: gruppo
+permalink: "notizie/anno/{{ gruppo.anno }}/index.html"
+eleventyComputed:
+  title: "Notizie del {{ gruppo.anno }}"
+  description: "Archivio delle notizie dell'Atletica Iriense Voghera pubblicate nel {{ gruppo.anno }}."
+---
+{%- set articoli = gruppo.articoli %}
+{%- set titoloLista = "Notizie del " + gruppo.anno %}
+{%- set catAttiva = "" %}
+{%- set annoAttivo = gruppo.anno %}
+{%- set totale = gruppo.articoli.length %}
+{%- set paginaN = 1 %}
+{%- set pagineTot = 1 %}
+{%- set baseUrl = "/notizie/anno/" + gruppo.anno + "/" %}
+{% include "partials/lista-notizie.njk" %}

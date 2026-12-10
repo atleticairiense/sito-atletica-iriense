@@ -1,0 +1,17 @@
+[
+  { "titolo": "Notizie", "url": "/notizie/" },
+  { "titolo": "Corsi", "url": "/corsi/", "sotto": [
+    { "titolo": "Corsi per bambini e ragazzi", "url": "/corsi/" },
+    { "titolo": "Scopri l’atletica", "url": "/atletica/" }
+  ]},
+  { "titolo": "Allenamenti", "url": "/allenamenti/" },
+  { "titolo": "Record", "url": "/record/" },
+  { "titolo": "Società", "url": "/societa/", "sotto": [
+    { "titolo": "Squadre e staff", "url": "/societa/" },
+    { "titolo": "Storia", "url": "/storia/" },
+    { "titolo": "Amatori", "url": "/amatori/" },
+    { "titolo": "Archivio foto", "url": "/foto/" },
+    { "titolo": "Regolamento campo", "url": "/regolamento/" }
+  ]},
+  { "titolo": "Contatti", "url": "/contatti/" }
+]

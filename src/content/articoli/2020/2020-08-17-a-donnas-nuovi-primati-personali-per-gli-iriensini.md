@@ -1,0 +1,9 @@
+---
+title: "A DONNAS NUOVI PRIMATI PERSONALI PER GLI IRIENSINI"
+date: '2020-08-17T09:58'
+categorie: ["Notizie"]
+vecchio_link: "https://iriense.wordpress.com/2020/08/17/a-donnas-nuovi-primati-personali-per-gli-iriensini/"
+---
+Domenica scorsa al meeting di atletica leggera di Donnas “Ferragosto +1” gli sprinter vogheresi hanno migliorato i loro primati personali dimostrando di avere ancora tanta voglia di gareggiare. Alberto Casareale ha portato il suo personal best sui m. 100 a 11″75 correndo però con troppa rigidità muscolare per la voglia di strafare. Nei m. 200 ha dimostrato tutto il suo valore terminando in 23″90 con un ottimo passaggio a metà gara ed un rettilineo finale ben distribuito ottimizzando il ritmo di corsa degli arti inferiori. Tra i cadetti Alessandro Rossi, al rientro agonistico dopo una positiva stagione indoor, ha limato di più di due decimi il suo primato sui m. 80 con il tempo di 9″90 vincendo la sua serie. La fatica emersa nelle falcate finali fa presagire la possibilità di far meglio ai campionati regionali di categoria. Esordio nel disco per Isaia Lucato che centra la finale ed arriva quinto con un ultimo lancio di m. 27,75, la tecnica in pedana è ancora da perfezionare, ma la prestazione ottenuta è senz’altro incoraggiante. In campo femminile Sonia Marongiu ferma il cronometro sotto la barriera dei tredici secondi sui m. 100 con 12″89 e corre una fase lanciata finalmente convincente, Alessia Milanesi è tornata sui livelli di due anni fa con il tempo di 13″13 che potrà incrementare migliorando la partenza. Per il settore cadette, nei m. 80, Agnese Pilla si è fatta sorprendere dallo sparo e non ha potuto replicare la sua miglior prestazione su questa distanza, ma il 10″80 la classifica comunque al quinto posto.
+
+![](/uploads/wp/2020/08/img_20200816_192213_2-1.jpg)

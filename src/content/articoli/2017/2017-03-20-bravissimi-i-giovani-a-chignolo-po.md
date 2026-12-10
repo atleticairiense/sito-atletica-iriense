@@ -1,0 +1,7 @@
+---
+title: "BRAVISSIMI I GIOVANI A CHIGNOLO PO"
+date: '2017-03-20T14:14'
+categorie: ["Giovanile","Notizie"]
+vecchio_link: "https://iriense.wordpress.com/2017/03/20/bravissimi-i-giovani-a-chignolo-po/"
+---
+![](/uploads/wp/2017/03/img-20170319-wa0001.jpg)Domenica mattina si è svolta la decima edizione del memorial “Luca Rezzani” una manifestazione dedicata al cross giovanile organizzata a Chignolo Po. I ragazzi dell’Atletica Iriense accompagnati dai tecnici Barbara Volpini e Federica Strada hanno mietuto vittorie e podi. Nella categoria ragazze secondo posto per Agnese Pilla, quarta Cecilia Tagliabue seguita da Sabina Bellomo e Marta Boselli, mentre tra i maschi, all’esordio in maglia iriensina, terzo posto per Sacha Gardella. Vittoria per Alice Inchisciano tra le esordienti B con al secondo posto Matilde Cremonte; tra i maschi della stessa categoria Leonardo Spanò si conferma il più forte vincendo anche questa gara al terzo posto Alessandro Imperiali ed a ruota Leonardo Picchi, Andrea Massa e Leonardo Meriggi. Tra gli ![](/uploads/wp/2017/03/img-20170319-wa0003.jpg)esordienti A secondo posto per Diego Lainati, terzo Filippo Villani e poi Lorenzo Gatti, Alessandro Chiapparoli, Daniele Boselli, Emanuele Imperiali e Niccolò Di Cunto. Ancora un terzo posto tra gli esordienti C del settore femminile con Greta Spanò, secondo in campo maschile ![](/uploads/wp/2017/03/img-20170319-wa0002.jpg)Filippo Picchi, seguito da Marcello Cremonte.  L’ottima preparazione invernale proposta dai nostri tecnici ha dato buoni frutti.

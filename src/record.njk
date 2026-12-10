@@ -1,0 +1,77 @@
+---
+layout: layouts/base.njk
+title: Record sociali
+permalink: /record/
+description: "Tutti i record sociali dell'Atletica Iriense Voghera, femminili e maschili, dagli Esordienti agli Assoluti e indoor: prestazione, atleta, anno. Aggiornati in automatico con i risultati FIDAL."
+bodyClass: pagina-record
+---
+{%- set cats = [
+  { k: "Esordienti", f: "Esordienti F", m: "Esordienti M" },
+  { k: "Ragazzi", f: "Ragazze", m: "Ragazzi" },
+  { k: "Cadetti", f: "Cadette", m: "Cadetti" },
+  { k: "Allievi", f: "Allieve", m: "Allievi" },
+  { k: "Assoluti", f: "Assolute", m: "Assoluti" },
+  { k: "Indoor", f: "Indoor", m: "Indoor" }
+] %}
+<section class="page-head page-head--ink">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Percorso"><a href="/">Home</a><span aria-hidden="true">/</span><span>Record</span></nav>
+    <h1 class="page-title">Record sociali</h1>
+    <p class="page-lead">Le migliori prestazioni di sempre con la maglia dell’Iriense, dagli Esordienti agli Assoluti, anche indoor. Filtra per categoria o cerca un atleta.</p>
+    <p class="rec-auto"><span class="rec-auto__dot" aria-hidden="true"></span>Aggiornati in automatico ogni notte con i risultati ufficiali FIDAL{% if fidal and fidal.aggiornato %} · ultimo record inserito il {{ fidal.aggiornato | dataIt }}{% endif %}</p>
+    <div class="rec-highlights" data-rec-highlights aria-live="polite"></div>
+  </div>
+</section>
+
+<div class="rec-tools" data-rec-tools>
+  <div class="wrap rec-tools__in">
+    <div class="seg" role="group" aria-label="Settore">
+      <button type="button" aria-pressed="true" data-sesso="F">Donne</button>
+      <button type="button" aria-pressed="false" data-sesso="M">Uomini</button>
+    </div>
+    <div class="rec-cats" role="group" aria-label="Categoria">
+      <button type="button" class="chip" aria-pressed="true" data-cat="tutte">Tutte</button>
+      {%- for c in cats %}<button type="button" class="chip" aria-pressed="false" data-cat="{{ c.k }}" data-f="{{ c.f }}" data-m="{{ c.m }}">{{ c.f }}</button>{% endfor %}
+    </div>
+    <label class="rec-search">
+      <span class="sr-only">Cerca atleta o specialità</span>
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input type="search" placeholder="Cerca atleta o gara" data-rec-q>
+    </label>
+  </div>
+</div>
+
+<section class="sec sec--tight">
+  <div class="wrap" data-rec-tables>
+    <p class="rec-empty" data-rec-empty hidden>Nessun record trovato. Prova con un altro nome o un’altra specialità.</p>
+    {%- for sesso in ["F", "M"] %}
+    {%- for c in cats %}
+    {%- set righe = record | dove("sesso", sesso) | dove("categoria", c.k) %}
+    <section class="rec-group" data-sesso="{{ sesso }}" data-cat="{{ c.k }}"{% if sesso == "M" %} hidden{% endif %} aria-labelledby="g-{{ sesso }}-{{ c.k }}">
+      <h2 class="rec-group__title" id="g-{{ sesso }}-{{ c.k }}">{{ c.f if sesso == "F" else c.m }} <span>{{ righe | length }} specialità</span></h2>
+      <div class="table-wrap">
+        <table class="tbl tbl--rec stack">
+          <thead><tr><th scope="col">Specialità</th><th scope="col" class="num">Prestazione</th><th scope="col">Atleta</th><th scope="col" class="num">Nato/a</th><th scope="col" class="num">Anno</th><th scope="col">Resiste da</th></tr></thead>
+          <tbody>
+            {%- for r in righe %}
+            {%- set eta = (build.anno - r.anno) if r.anno else null %}
+            <tr data-q="{{ (r.specialita + ' ' + r.atleta) | lower }}"{% if not r.prestazione %} class="is-vacant"{% endif %}>
+              <th scope="row">{{ r.specialita }}{% if r.note %}<small>{{ r.note }}</small>{% endif %}</th>
+              <td class="num rec-perf">{{ r.prestazione or "—" }}{% if r.anno and (build.anno - r.anno) <= 2 %} <em class="new">nuovo</em>{% endif %}{% if r.vento %}<small class="rec-wind">vento {{ r.vento | replace(".", ",") }}</small>{% endif %}</td>
+              <td>{% if r.atleta and r.url %}<a href="{{ r.url }}" target="_blank" rel="noopener" title="Scheda FIDAL di {{ r.atleta }}">{{ r.atleta }}</a>{% elif r.atleta %}{{ r.atleta }}{% else %}<span class="muted">Record da stabilire</span>{% endif %}
+                {%- if r.parziali %}<details class="partials"><summary>Le prove</summary><p>{{ r.parziali }}</p></details>{% endif %}</td>
+              <td class="num">{{ r.nascita or "–" }}</td>
+              <td class="num">{{ r.anno or "–" }}</td>
+              <td>{% if eta != null %}<span class="age" style="--a:{{ [eta, 70] | min }}"><span class="age__bar"></span>{% if eta == 0 %}quest’anno{% elif eta == 1 %}1 anno{% else %}{{ eta }} anni{% endif %}</span>{% endif %}</td>
+            </tr>
+            {%- endfor %}
+          </tbody>
+        </table>
+      </div>
+    </section>
+    {%- endfor %}
+    {%- endfor %}
+    <p class="small rec-foot">I record si aggiornano da soli con i risultati pubblicati sul sito FIDAL (solo gare con la maglia dell’Iriense, vento regolare, attrezzi della categoria). I tempi manuali restano in righe a parte. Le staffette e i record più vecchi del 2005 non sono su FIDAL: per quelli, o per una segnalazione, scrivi a <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+  </div>
+</section>
+<script type="application/json" id="record-data">{{ record | dump | safe }}</script>

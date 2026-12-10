@@ -1,0 +1,87 @@
+{
+  "categorie": [
+    { "nome": "Esordienti 4", "sigla": "EM4 / EF4", "da": 4, "a": 5 },
+    { "nome": "Esordienti 6", "sigla": "EM6 / EF6", "da": 6, "a": 7 },
+    { "nome": "Esordienti 8", "sigla": "EM8 / EF8", "da": 8, "a": 9 },
+    { "nome": "Esordienti 10", "sigla": "EM10 / EF10", "da": 10, "a": 11 },
+    { "nome": "Ragazzi / Ragazze", "sigla": "RM / RF", "da": 12, "a": 13 },
+    { "nome": "Cadetti / Cadette", "sigla": "CM / CF", "da": 14, "a": 15 },
+    { "nome": "Allievi / Allieve", "sigla": "AM / AF · Under 18", "da": 16, "a": 17 },
+    { "nome": "Juniores", "sigla": "JM / JF · Under 20", "da": 18, "a": 19 },
+    { "nome": "Promesse", "sigla": "PM / PF · Under 23", "da": 20, "a": 22 },
+    { "nome": "Seniores", "sigla": "SM / SF", "da": 23, "a": 34 },
+    { "nome": "Master", "sigla": "SM35, SM40, SF45…", "da": 35, "a": null }
+  ],
+  "specialita": [
+    {
+      "id": "corse", "nome": "Corse", "record": true,
+      "intro": "Dalla velocità pura alla maratona: si corre in pista, su strada e nei prati.",
+      "gare": [
+        { "nome": "Velocità", "testo": "60 m indoor, 100, 200 e 400 metri. Si parte dai blocchi e ognuno corre nella propria corsia." },
+        { "nome": "Ostacoli", "testo": "100 hs (donne), 110 hs (uomini) e 400 hs. Altezza e distanze degli ostacoli cambiano con la categoria." },
+        { "nome": "Mezzofondo", "testo": "800, 1500 metri e il miglio: tattica, ritmo e volata finale." },
+        { "nome": "Fondo e siepi", "testo": "3000, 5000 e 10000 metri in pista; i 3000 siepi con barriere e riviera d’acqua." },
+        { "nome": "Staffette", "testo": "4×100 e 4×400: quattro atleti e un testimone da passarsi nella zona di cambio." },
+        { "nome": "Strada e cross", "testo": "Dalle corse in città alla mezza maratona e alla maratona; d’inverno la corsa campestre nei prati." }
+      ]
+    },
+    {
+      "id": "salti", "nome": "Salti", "record": true,
+      "intro": "Due salti in elevazione e due in estensione. Conta la misura migliore tra i tentativi validi.",
+      "gare": [
+        { "nome": "Salto in alto", "testo": "Si supera l’asticella dopo una rincorsa curva; tre errori consecutivi e si è fuori." },
+        { "nome": "Salto con l’asta", "testo": "Un’asta flessibile per volare oltre l’asticella: la specialità più tecnica." },
+        { "nome": "Salto in lungo", "testo": "Rincorsa veloce, stacco sulla tavoletta e atterraggio nella sabbia." },
+        { "nome": "Salto triplo", "testo": "Tre balzi in sequenza (hop, step, jump) prima di atterrare nella buca." }
+      ]
+    },
+    {
+      "id": "lanci", "nome": "Lanci", "record": true,
+      "intro": "Forza, velocità e tecnica. Il peso degli attrezzi cresce con l’età.",
+      "gare": [
+        { "nome": "Peso", "testo": "La sfera si spinge da una pedana circolare, partendo dal collo." },
+        { "nome": "Disco", "testo": "Rotazione nella pedana e lancio del disco dentro il settore." },
+        { "nome": "Giavellotto", "testo": "Rincorsa in avanti e lancio sopra la spalla." },
+        { "nome": "Martello", "testo": "Una sfera legata a un cavo, lanciata dopo alcuni giri su se stessi." },
+        { "nome": "Vortex", "testo": "L’attrezzo dei più piccoli: un piccolo missile morbido che insegna il gesto del giavellotto." }
+      ]
+    },
+    {
+      "id": "multiple", "nome": "Prove multiple", "record": true,
+      "intro": "Più gare in uno o due giorni, con un punteggio per ogni prova: vince chi è più completo.",
+      "gare": [
+        { "nome": "Decathlon", "testo": "Dieci prove per gli uomini assoluti, in due giornate." },
+        { "nome": "Eptathlon", "testo": "Sette prove per le donne assolute." },
+        { "nome": "Nelle categorie giovanili", "testo": "Triathlon, pentathlon, esathlon e octathlon: versioni ridotte per avvicinarsi a tutte le specialità." }
+      ]
+    },
+    {
+      "id": "marcia", "nome": "Marcia", "record": true,
+      "intro": "Si cammina veloci, sempre con un piede a terra e la gamba tesa all’appoggio: lo controllano i giudici.",
+      "gare": [
+        { "nome": "In pista", "testo": "Dai 2 km dei Ragazzi ai 10 km degli assoluti." },
+        { "nome": "Su strada", "testo": "Le distanze lunghe, fino alla 20 km e oltre. Voghera ha ospitato i Campionati Italiani della 20 km di marcia." }
+      ]
+    }
+  ],
+  "faq": [
+    { "domanda": "Da che età si può iniziare?", "risposta": "<p>I nostri corsi accolgono i bambini a partire dai più piccoli: nella stagione in corso il gruppo più giovane è quello dei nati nel 2022–2023. Trovi tutti i gruppi nella pagina <a href=\"/corsi/\">Corsi</a>.</p>" },
+    { "domanda": "Che certificato medico serve?", "risposta": "<p>Dai 6 agli 11 anni serve il certificato medico sportivo <b>non agonistico</b>; da 12 anni in su il certificato <b>agonistico</b> per l’atletica leggera. Valgono un anno dalla data di emissione e vanno consegnati in originale (dal <a href=\"/regolamento/\">regolamento della società</a>).</p>" },
+    { "domanda": "Servono le scarpe chiodate?", "risposta": "<p>No. Per Esordienti e Ragazzi il regolamento FIDAL non consente le scarpe chiodate, neanche togliendo i chiodi: bastano scarpe da ginnastica comode. Le chiodate arrivano più avanti, con i consigli dell’allenatore.</p>" },
+    { "domanda": "Quanto costa?", "risposta": "<p>La quota sociale e le quote di frequenza sono stabilite ogni anno dal Consiglio Direttivo. Le cifre aggiornate sono nel <a href=\"/regolamento/\">regolamento</a>; per i corsi chiedi all’istruttore del gruppo o scrivi alla società.</p>" },
+    { "domanda": "Si gareggia subito?", "risposta": "<p>Nei corsi si gioca e si impara a correre, saltare e lanciare. Chi vuole può partecipare alle gare giovanili (cross d’inverno, pista in primavera e in autunno), sempre seguito dagli istruttori.</p>" },
+    { "domanda": "Dove ci si allena d’inverno?", "risposta": "<p>Al Campo Giovani di via Barbieri e, per alcuni gruppi, anche in palestra. Gli orari invernali del settore agonistico sono nella pagina <a href=\"/allenamenti/\">Allenamenti</a>.</p>" }
+  ],
+  "glossario": [
+    { "termine": "PB / primato personale", "definizione": "La migliore prestazione di sempre di un atleta in una specialità." },
+    { "termine": "SB / stagionale", "definizione": "La migliore prestazione dell’atleta nella stagione in corso." },
+    { "termine": "Record sociale", "definizione": "La migliore prestazione di sempre ottenuta con la maglia della società, per categoria." },
+    { "termine": "Manuale ed elettrico", "definizione": "Il cronometraggio può essere a mano (al decimo, es. 12″4) o elettrico (al centesimo, es. 12″47)." },
+    { "termine": "Vento", "definizione": "In velocità, ostacoli brevi, lungo e triplo un vento a favore oltre i 2 metri al secondo rende la prestazione non valida per i record." },
+    { "termine": "CdS", "definizione": "Campionato di Società: le prestazioni degli atleti si sommano in un punteggio di squadra." },
+    { "termine": "Grand Prix", "definizione": "Circuito di più gare con una classifica finale: a Voghera si corrono prove dei Grand Prix provinciali FIDAL Pavia." },
+    { "termine": "Minimo", "definizione": "La prestazione da raggiungere per partecipare a un campionato, per esempio gli Italiani di categoria." },
+    { "termine": "Indoor", "definizione": "La stagione al coperto, in inverno, con pista da 200 metri e gare come i 60 metri." },
+    { "termine": "Esordienti", "definizione": "La prima categoria dell’atletica, dai 4 agli 11 anni, divisa in fasce di due anni." }
+  ]
+}

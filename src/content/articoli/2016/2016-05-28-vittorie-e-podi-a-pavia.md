@@ -1,0 +1,10 @@
+---
+title: "VITTORIE E PODI A PAVIA"
+date: '2016-05-28T21:33'
+categorie: ["Giovanile"]
+vecchio_link: "https://iriense.wordpress.com/2016/05/28/vittorie-e-podi-a-pavia/"
+---
+![Barbara ed i suoi ragazzi a Pavia](/uploads/wp/2016/05/20160528_170125_resized.jpg)
+*Barbara ed i suoi ragazzi a Pavia*
+
+Nel corso del meeting regionale di atletica leggera O. Caiello,  che si è svolto sabato sul campo di Pavia, i giovani atleti dell’Iriense Voghera si sono distinti con record e piazzamenti sul podio. Ha iniziato, tra gli esordienti, Agnese Pilla che si è imposta nella velocità con il tempo di 9″48 sui m. 60. Nella categoria ragazze secondo posto nel campionato provinciale dei m. 1000 per Ludovica Pilla con i primato personale di 3’37″54 seguita da Beatrice Tinelli e Marlena Coralli che poi si è classificata al terzo posto nella prova dei m. 200 con il tempo di 32″48 seguita al quinto posto da Giulia Adamanti con 33″02. In campo maschile vittoria per Elvis Coralli sui m. 1000 con il tempo di 3’30″0 che poi è salito sul secondo gradino del podio sui m. 200 con il tempo di 28″82, buona la gara di Pietro Guerra che ha terminato i m. 1000 con il tempo di 3’46″82. Nel settore cadette ottimo il tempo di Mariana Ascagni che ha terminato i m. 200 in 27″94, miglior prestazione vogherese under 14, classificandosi al terzo posto, mentre tra i cadetti Luca Musitelli ottiene anche lui il primato vogherese under 14 sui m. 200 con il tempo di 25″52 e poi si classifica poi al secondo posto sui m. 1000 con 3’08″62 seguito da Alessio Moglia, Lorenzo Stafforini, Luca Girani e Simone Caldironi. In campo femminile tra le allieve secondo posto per Sara Moroni che nonostante qualche difficoltà nella rincorsa ottiene m. 4,27 e vittoria nel maschile per Luca Moretti, anche per lui in difficoltà dal punto di vista tecnico, ma con un salto a m. 5,27 chiude la gara. Sui m. 200 allievi Simone Bin, al ritorno su una pista di atletica dopo due anni, sigla un ottimo 23″96 che dimostra che le sue potenzialità sono ancora tutte da scoprire.

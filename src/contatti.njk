@@ -1,0 +1,55 @@
+---
+layout: layouts/base.njk
+title: Dove siamo e contatti
+permalink: /contatti/
+description: "Come raggiungere il Campo Giovani dell'Atletica Iriense in via Luigi Barbieri 182 a Voghera (PV). Email, telefono, Facebook e Instagram."
+bodyClass: pagina-contatti
+---
+<section class="page-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Percorso"><a href="/">Home</a><span aria-hidden="true">/</span><span>Contatti</span></nav>
+    <h1 class="page-title">Dove siamo e contatti</h1>
+    <p class="page-lead">Il Campo Giovani si trova a Voghera in via Barbieri n. 182.</p>
+  </div>
+</section>
+
+<section class="sec sec--tight" data-pagefind-body>
+  <div class="wrap contact-grid">
+    <div class="map-card">
+      <svg class="map-card__track" viewBox="0 0 600 380" role="img" aria-label="La pista del Campo Giovani">
+        <rect x="0" y="0" width="600" height="380" fill="var(--blue-deep)"/>
+        <g fill="none" stroke-width="44" stroke="var(--tartan)"><rect x="70" y="70" width="460" height="240" rx="120"/></g>
+        <g fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.4">
+          {%- for i in range(0, 7) %}<rect x="{{ 50 + i * 6.3 }}" y="{{ 50 + i * 6.3 }}" width="{{ 500 - i * 12.6 }}" height="{{ 280 - i * 12.6 }}" rx="{{ 140 - i * 6.3 }}"/>{% endfor %}
+        </g>
+        <rect x="114" y="114" width="372" height="152" rx="76" fill="#2f7a4b"/>
+        <g class="map-card__pin" transform="translate(300 150)"><circle r="26" fill="#fff" opacity=".18"/><path d="M0-34a17 17 0 0 0-17 17c0 13 17 33 17 33s17-20 17-33A17 17 0 0 0 0-34zm0 23a6 6 0 1 1 0-12 6 6 0 0 1 0 12z" fill="#fff"/></g>
+        <text x="300" y="215" text-anchor="middle" fill="#fff" font-family="Archivo, sans-serif" font-weight="800" font-size="20" letter-spacing="1">CAMPO GIOVANI</text>
+      </svg>
+      <div class="map-card__body">
+        <address><b>{{ site.indirizzo.luogo }}</b><br>{{ site.indirizzo.via }}<br>{{ site.indirizzo.cap }} {{ site.indirizzo.citta }} ({{ site.indirizzo.provincia }}), Italia</address>
+        <div class="cta-row">
+          <a class="btn btn--tartan" href="{{ site.indicazioni }}" target="_blank" rel="noopener">Indicazioni stradali</a>
+          <a class="btn btn--line" href="{{ site.mappa }}" target="_blank" rel="noopener">Apri in Google Maps</a>
+        </div>
+      </div>
+    </div>
+    <div class="contact-list">
+      <a class="contact-item" href="mailto:{{ site.email }}"><span>Email</span><b>{{ site.email }}</b></a>
+      <a class="contact-item" href="tel:+39{{ site.telefono | replace(' ', '') }}"><span>Telefono</span><b>{{ site.telefono }}</b></a>
+      <a class="contact-item" href="{{ site.social.instagram }}" target="_blank" rel="noopener"><span>Instagram</span><b>{{ site.social.instagramNome }}</b></a>
+      <a class="contact-item" href="{{ site.social.facebook }}" target="_blank" rel="noopener"><span>Facebook</span><b>{{ site.social.facebookNome }}</b></a>
+      <a class="contact-item" href="mailto:{{ site.emailFidal }}"><span>Email FIDAL</span><b>{{ site.emailFidal }}</b></a>
+      <a class="contact-item" href="{{ site.fidal.pagina }}" target="_blank" rel="noopener"><span>FIDAL · codice società {{ site.fidal.codice }}</span><b>I nostri atleti sul sito FIDAL</b></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--paper sec--tight">
+  <div class="wrap tiles">
+    <a class="tile" href="/corsi/"><b>Corsi</b><span>Bambini e ragazzi per anno di nascita</span></a>
+    <a class="tile" href="/allenamenti/"><b>Allenamenti</b><span>Dal lunedì al venerdì al Campo Giovani</span></a>
+    <a class="tile" href="/amatori/"><b>Amatori</b><span>Referenti e informazioni</span></a>
+    <a class="tile" href="/regolamento/"><b>Regolamento</b><span>Accesso al campo e quote</span></a>
+  </div>
+</section>

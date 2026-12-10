@@ -1,0 +1,34 @@
+{#- Trova il corso: scegli l'anno di nascita -#}
+{%- set primo = corsi.gruppi | first %}
+{%- set anni = [] %}
+{%- for g in corsi.gruppi %}{% for a in range(g.annoDa, g.annoA + 1) %}{% set anni = (anni.push(a), anni) %}{% endfor %}{% endfor %}
+{%- set anniOrd = anni | sort %}
+<div class="finder__box" data-finder>
+  <fieldset class="finder__years">
+    <legend class="sr-only">Anno di nascita</legend>
+    <input class="finder__radio" type="radio" name="anno" id="anno-prima" value="prima">
+    <label class="finder__year finder__year--wide" for="anno-prima">Prima del {{ anniOrd | first }}</label>
+    {%- for a in anniOrd %}
+    <input class="finder__radio" type="radio" name="anno" id="anno-{{ a }}" value="{{ a }}"{% if loop.first %} checked{% endif %}>
+    <label class="finder__year" for="anno-{{ a }}">{{ a }}</label>
+    {%- endfor %}
+  </fieldset>
+  <div class="finder__result" aria-live="polite">
+    {%- for g in corsi.gruppi %}
+    <article class="course" data-da="{{ g.annoDa }}" data-a="{{ g.annoA }}"{% if not loop.first %} hidden{% endif %}>
+      <p class="course__years">Nati nel {{ g.annoDa }}{% if g.annoA != g.annoDa %} e {{ g.annoA }}{% endif %}</p>
+      <dl class="course__facts">
+        <div><dt>Istruttore</dt><dd>{{ g.tecnico }}</dd></div>
+        <div><dt>Quando</dt><dd>{{ g.quando }}</dd></div>
+        <div><dt>Dove</dt><dd>{{ g.dove }}</dd></div>
+      </dl>
+      <a class="btn btn--tartan" href="mailto:{{ site.email }}?subject={{ ('Informazioni corso nati ' + g.annoDa + '-' + g.annoA) | urlencode }}">Chiedi informazioni</a>
+    </article>
+    {%- endfor %}
+    <article class="course" data-da="0" data-a="{{ (anniOrd | first) - 1 }}" hidden>
+      <p class="course__years">Nati prima del {{ anniOrd | first }}</p>
+      <p class="course__text">I ragazzi più grandi si allenano con il settore agonistico (fondo, velocità e salti) al Campo Giovani, dal lunedì al venerdì.</p>
+      <a class="btn btn--tartan" href="/allenamenti/">Vedi gli allenamenti</a>
+    </article>
+  </div>
+</div>

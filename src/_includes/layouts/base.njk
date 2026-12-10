@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="it" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{%- set titoloPagina = (title + " · " + site.nome) if title and title != site.nome else (site.nome + " · " + site.motto) %}
+<title>{{ titoloPagina }}</title>
+{%- if site.nascondiDaGoogle or anteprima %}<meta name="robots" content="noindex, nofollow">{% endif %}
+<meta name="description" content="{{ (description or site.descrizione) | striptags }}">
+<link rel="canonical" href="{{ urlSito }}{{ page.url }}">
+<meta name="theme-color" content="#0c2470">
+{%- if site.googleVerification %}<meta name="google-site-verification" content="{{ site.googleVerification }}">{% endif %}
+<meta property="og:type" content="{{ 'article' if layout == 'layouts/articolo.njk' else 'website' }}">
+<meta property="og:site_name" content="{{ site.nome }}">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="{{ title or site.nome }}">
+<meta property="og:description" content="{{ (description or site.descrizione) | striptags }}">
+<meta property="og:url" content="{{ urlSito }}{{ page.url }}">
+{%- set ogSrc = ogFoto or copertina %}
+<meta property="og:image" content="{{ urlSito }}{% ogImage ogSrc %}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="application/atom+xml" title="Notizie Atletica Iriense" href="/feed.xml">
+<link rel="preload" href="/assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/instrument-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/main.css?v={{ build.versione }}">
+<script>document.documentElement.classList.replace('no-js','js');</script>
+<script type="application/ld+json">{% schemaJson site, urlSito, page, title, date, copertina, layout %}</script>
+{%- if site.cloudflareAnalytics %}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ site.cloudflareAnalytics }}"}'></script>{% endif %}
+{%- if site.goatcounter %}<script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>{% endif %}
+{%- block head %}{% endblock %}
+</head>
+<body class="{{ bodyClass or '' }}">
+<a class="skip" href="#contenuto">Vai al contenuto</a>
+{% include "partials/header.njk" %}
+<main id="contenuto">
+{{ content | safe }}
+</main>
+{% include "partials/footer.njk" %}
+{% include "partials/lightbox.njk" %}
+<script src="/assets/js/main.js?v={{ build.versione }}" defer></script>
+{%- block scripts %}{% endblock %}
+{%- if anteprima %}
+<div class="avviso-anteprima" data-avviso role="note"><span><b>Anteprima per la valutazione.</b> Qui ci sono le notizie da agosto 2026: il sito definitivo avrà tutti i 651 articoli dal 2005 e la ricerca.</span><button type="button" data-chiudi aria-label="Chiudi avviso">×</button></div>
+{%- endif %}
+</body>
+</html>

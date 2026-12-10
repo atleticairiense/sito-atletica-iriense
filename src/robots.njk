@@ -1,0 +1,8 @@
+---
+permalink: /robots.txt
+eleventyExcludeFromCollections: true
+---
+User-agent: *
+{% if site.nascondiDaGoogle %}Disallow: /{% else %}Allow: /{% endif %}
+
+Sitemap: {{ urlSito }}/sitemap.xml

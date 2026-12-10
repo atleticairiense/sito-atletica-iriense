@@ -1,0 +1,38 @@
+{
+  "name": "atletica-iriense-sito",
+  "version": "1.0.0",
+  "description": "Sito ufficiale A.S.D. Atletica Iriense Voghera",
+  "scripts": {
+    "start": "eleventy --serve",
+    "build": "eleventy && node scripts/pulisci-immagini.mjs && pagefind --site _site",
+    "anteprima": "ANTEPRIMA=1 eleventy --output=_anteprima && pagefind --site _anteprima",
+    "giornali": "node scripts/importa-giornali.mjs",
+    "giornali:verifica": "node scripts/importa-giornali.mjs --verifica",
+    "record": "node scripts/aggiorna-record.mjs",
+    "record:verifica": "node scripts/aggiorna-record.mjs --verifica"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@11ty/eleventy": "^3.1.8",
+    "@11ty/eleventy-img": "^7.1.1",
+    "@11ty/eleventy-plugin-rss": "^3.1.0",
+    "js-yaml": "^5.6.0",
+    "pagefind": "^1.6.0",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@fontsource-variable/instrument-sans": "^5.3.1",
+    "he": "^2.0.0",
+    "jsdom": "^31.0.1",
+    "turndown": "^7.2.5",
+    "turndown-plugin-gfm": "^1.0.2"
+  },
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}

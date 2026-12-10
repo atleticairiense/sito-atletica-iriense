@@ -1,0 +1,58 @@
+---
+layout: layouts/base.njk
+bodyClass: pagina-articolo
+---
+{%- set cats = { categorie: categorie } | categorie %}
+{%- set foto = copertina %}
+<article class="art" data-pagefind-body>
+  <header class="art__head wrap">
+    <nav class="crumbs" aria-label="Percorso"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/notizie/">Notizie</a></nav>
+    <p class="art__meta">
+      {%- for c in cats %}<a class="bib bib--{{ c | catSlug }}" href="/notizie/categoria/{{ c | catSlug }}/" data-pagefind-filter="categoria">{{ c }}</a>{% endfor %}
+      <time datetime="{{ page.date | ymd }}" data-pagefind-meta="data">{{ page.date | dataIt }}</time>
+    </p>
+    <h1 class="art__title">{{ title | safe }}</h1>
+  </header>
+  {%- if foto %}
+  <figure class="art__cover wrap">
+    <img src="{{ foto }}" alt="" loading="eager" fetchpriority="high" sizes="(min-width: 1100px) 1100px, 100vw" data-pagefind-meta="image[src]" style="view-transition-name: foto-{{ page.fileSlug | replace('.', '') | truncate(60, true, '') }}">
+  </figure>
+  {%- endif %}
+  <div class="art__body wrap">
+    <div class="prose" data-gallery>
+      {{ content | safe }}
+      {%- if galleria and galleria.length %}
+      <div class="art-gallery" aria-label="Galleria foto">
+        {%- for f in galleria %}<img src="{{ f }}" alt="Foto {{ loop.index }} di {{ galleria.length }}: {{ title | striptags }}" sizes="(min-width: 900px) 300px, 50vw">{% endfor %}
+      </div>
+      {%- endif %}
+      {%- if fonti and fonti.length %}
+      <p class="art__fonte">Pubblicato anche su {% for f in fonti %}<a href="{{ f.url }}" target="_blank" rel="noopener">{{ f.nome }}</a>{% if not loop.last %}{% if loop.revindex == 2 %} e {% else %}, {% endif %}{% endif %}{% endfor %}.</p>
+      {%- endif %}
+    </div>
+    <aside class="share" aria-label="Condividi">
+      <p class="share__label">Condividi</p>
+      <a class="share__btn share__btn--wa" href="https://wa.me/?text={{ (title + ' ' + urlSito + page.url) | urlencode }}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3zm0 16.4a7.4 7.4 0 0 1-3.8-1l-.3-.2-2.7.7.7-2.6-.2-.3A7.4 7.4 0 1 1 12 19.4zm4-5.5c-.2-.1-1.3-.7-1.5-.7-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6 6 0 0 1-3-2.6c-.2-.4.2-.4.6-1.2.1-.1 0-.3 0-.4l-.7-1.6c-.2-.4-.4-.4-.5-.4h-.4a.8.8 0 0 0-.6.3 2.4 2.4 0 0 0-.8 1.8 4.3 4.3 0 0 0 .9 2.2 9.6 9.6 0 0 0 3.7 3.3c1.4.6 1.9.6 2.6.5a2.2 2.2 0 0 0 1.4-1c.2-.5.2-.9.1-1z" fill="currentColor"/></svg>WhatsApp</a>
+      <a class="share__btn" href="https://www.facebook.com/sharer/sharer.php?u={{ (urlSito + page.url) | urlencode }}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3z" fill="currentColor"/></svg>Facebook</a>
+      <button class="share__btn" type="button" data-copy="{{ urlSito }}{{ page.url }}"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg><span data-copy-label>Copia link</span></button>
+    </aside>
+  </div>
+</article>
+
+{%- set correlati = collections.articoli | correlati({ url: page.url, data: { categorie: categorie } }, 3) %}
+{%- set piuNuovo = collections.articoli | getPreviousCollectionItem %}
+{%- set piuVecchio = collections.articoli | getNextCollectionItem %}
+<nav class="art-nav wrap" aria-label="Altri articoli">
+  {%- if piuVecchio %}<a class="art-nav__link" href="{{ piuVecchio.url }}"><span>← Articolo precedente</span>{{ piuVecchio.data.title | safe }}</a>{% else %}<span></span>{% endif %}
+  {%- if piuNuovo %}<a class="art-nav__link art-nav__link--next" href="{{ piuNuovo.url }}"><span>Articolo successivo →</span>{{ piuNuovo.data.title | safe }}</a>{% endif %}
+</nav>
+{%- if correlati.length %}
+<section class="sec sec--tight related" aria-labelledby="rel-title">
+  <div class="wrap">
+    <h2 class="h3" id="rel-title">Leggi anche</h2>
+    <div class="cards-3">
+      {%- for post in correlati %}{% set grande = false %}{% include "partials/card.njk" %}{% endfor %}
+    </div>
+  </div>
+</section>
+{%- endif %}

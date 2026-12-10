@@ -1,0 +1,7 @@
+node_modules/
+_site/
+_anteprima/
+.cache/
+.DS_Store
+Thumbs.db
+.wrangler/

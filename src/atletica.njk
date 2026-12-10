@@ -1,0 +1,111 @@
+---
+layout: layouts/base.njk
+title: Scopri l’atletica
+permalink: /atletica/
+description: "Guida all'atletica leggera per genitori e nuovi atleti: categorie FIDAL per anno di nascita, le specialità (corse, salti, lanci, prove multiple, marcia), come iniziare e glossario."
+bodyClass: pagina-atletica
+ogFoto: /uploads/wp/2025/02/025_feb-ancona_la-barbera.jpg
+---
+<section class="page-head page-head--photo">
+  <div class="page-head__media"><img src="/uploads/wp/2025/02/025_feb-ancona_la-barbera.jpg" alt="Gara di ostacoli indoor" loading="eager" fetchpriority="high" sizes="100vw"></div>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Percorso"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/corsi/">Corsi</a><span aria-hidden="true">/</span><span>Scopri l’atletica</span></nav>
+    <h1 class="page-title">Scopri l’atletica</h1>
+    <p class="page-lead">Categorie, specialità e primi passi: tutto quello che serve sapere prima di scendere in pista, spiegato semplice.</p>
+  </div>
+</section>
+
+<nav class="toc wrap" aria-label="In questa pagina">
+  <a href="#categorie">Categorie per età</a><a href="#specialita">Le specialità</a><a href="#iniziare">Come iniziare</a><a href="#glossario">Glossario</a>
+</nav>
+
+<section class="sec" id="categorie" aria-labelledby="cat-title" data-pagefind-body>
+  <div class="wrap split split--top">
+    <div class="split__text">
+      <h2 class="h2" id="cat-title">In che categoria gareggia?</h2>
+      <p>Nell’atletica le categorie dipendono dall’<b>anno di nascita</b>, non dal giorno del compleanno: per tutta la stagione si conta l’età che l’atleta compie nell’anno. Scrivi l’anno di nascita e scopri la categoria FIDAL della stagione.</p>
+      <div class="calc" data-calc data-anno="{{ build.anno }}">
+        <label class="calc__label" for="calc-anno">Anno di nascita</label>
+        <div class="calc__row">
+          <input class="calc__input" id="calc-anno" type="number" inputmode="numeric" min="1930" max="{{ build.anno }}" value="2015" data-calc-input>
+          <div class="calc__out" aria-live="polite">
+            <p class="calc__cat" data-calc-cat>Esordienti 10</p>
+            <p class="calc__det" data-calc-det>10–11 anni · stagione {{ build.anno }}</p>
+          </div>
+        </div>
+        <p class="calc__link" data-calc-link></p>
+      </div>
+    </div>
+    <div class="table-wrap">
+      <table class="tbl tbl--cats">
+        <caption class="sr-only">Categorie FIDAL per età</caption>
+        <thead><tr><th scope="col">Categoria</th><th scope="col">Età nell’anno</th><th scope="col">Nati nel {{ build.anno }}</th></tr></thead>
+        <tbody>
+          {%- for c in atletica.categorie %}
+          <tr><th scope="row">{{ c.nome }}{% if c.sigla %} <small>{{ c.sigla }}</small>{% endif %}</th><td>{{ c.da }}{% if c.a %}–{{ c.a }}{% else %} e oltre{% endif %} anni</td><td class="num">{% if c.a %}{{ build.anno - c.a }}–{% endif %}{{ build.anno - c.da }}{% if not c.a %} e prima{% endif %}</td></tr>
+          {%- endfor %}
+        </tbody>
+      </table>
+      <p class="small">Esordienti, Ragazzi e Cadetti sono le categorie giovanili; dagli Allievi in su si parla di categorie assolute. I Master gareggiano in fasce di cinque anni (SM35, SM40, SF45…).</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--paper" id="specialita" aria-labelledby="spec-title">
+  <div class="wrap">
+    <div class="sec__head">
+      <h2 class="h2" id="spec-title">Le specialità</h2>
+      <p class="sec__note">Correre, saltare, lanciare: l’atletica è tanti sport in uno. Tocca una famiglia per scoprire le gare.</p>
+    </div>
+    <div class="spec" data-tabs>
+      <div class="spec__tabs" role="tablist" aria-label="Famiglie di specialità">
+        {%- for f in atletica.specialita %}<button role="tab" id="tab-{{ f.id }}" aria-controls="pan-{{ f.id }}" aria-selected="{{ 'true' if loop.first else 'false' }}" tabindex="{{ '0' if loop.first else '-1' }}"><span class="spec__n">{{ loop.index }}</span>{{ f.nome }}</button>{% endfor %}
+      </div>
+      {%- for f in atletica.specialita %}
+      <div class="spec__panel" role="tabpanel" id="pan-{{ f.id }}" aria-labelledby="tab-{{ f.id }}"{% if not loop.first %} hidden{% endif %}>
+        <p class="spec__intro">{{ f.intro }}</p>
+        <dl class="spec__list">
+          {%- for g in f.gare %}<div><dt>{{ g.nome }}</dt><dd>{{ g.testo }}</dd></div>{% endfor %}
+        </dl>
+        {%- if f.record %}<a class="link-arrow" href="/record/">I record sociali di questa famiglia</a>{% endif %}
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="iniziare" aria-labelledby="start-title">
+  <div class="wrap split split--top">
+    <div class="split__text">
+      <h2 class="h2" id="start-title">Come iniziare</h2>
+      <p>Domande che ci fanno spesso i genitori al Campo Giovani. Per tutto il resto, scrivici a <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+    </div>
+    <div class="faq">
+      {%- for q in atletica.faq %}
+      <details class="faq__item"{% if loop.first %} open{% endif %}>
+        <summary>{{ q.domanda }}</summary>
+        <div class="faq__a">{{ q.risposta | safe }}</div>
+      </details>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--ink" id="glossario" aria-labelledby="glo-title">
+  <div class="wrap">
+    <h2 class="h2" id="glo-title">Piccolo glossario</h2>
+    <dl class="glossary">
+      {%- for g in atletica.glossario %}<div><dt>{{ g.termine }}</dt><dd>{{ g.definizione }}</dd></div>{% endfor %}
+    </dl>
+  </div>
+</section>
+
+<section class="sec sec--tight">
+  <div class="wrap">
+    <p class="small sources">Fonti: FIDAL, <a href="https://www.fidal.it/upload/REGOLAMENTO%20ATTIVITA%27%20GIOVANILE%202026.pdf" target="_blank" rel="noopener">Regolamento attività giovanile 2026</a> e disposizioni sul tesseramento; <a href="/regolamento/">Regolamento A.S.D. Atletica Iriense 2025</a>. Le regole possono cambiare di anno in anno: fa fede il regolamento federale in vigore.</p>
+    <div class="cta-row">
+      <a class="btn btn--tartan" href="/corsi/#trova">Trova il corso giusto</a>
+      <a class="btn btn--line" href="/record/">Guarda i record sociali</a>
+    </div>
+  </div>
+</section>

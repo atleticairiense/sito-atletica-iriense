@@ -1,0 +1,147 @@
+---
+layout: layouts/base.njk
+title: Atletica Iriense Voghera
+description: "Atletica leggera a Voghera dal 1955: corsi per bambini e ragazzi dai 3 anni, settore giovanile, assoluto e amatori al Campo Giovani di via Barbieri. Notizie, risultati e record sociali."
+bodyClass: home
+eleventyComputed:
+  ogFoto: "{{ home.heroFoto }}"
+---
+{%- set ultimi = collections.articoli | limit(5) %}
+{%- set evid = collections.inEvidenza | first %}
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero__media">
+    <img src="{{ home.heroFoto }}" alt="{{ home.heroAlt }}" loading="eager" fetchpriority="high" sizes="100vw" eleventy:widths="800,1280,1920">
+  </div>
+  <svg class="hero__lanes" viewBox="0 0 1600 480" preserveAspectRatio="none" aria-hidden="true">
+    {%- for i in range(0, 9) %}<line x1="0" x2="1600" y1="{{ i * 60 }}" y2="{{ i * 60 }}" style="--i:{{ i }}"/>{% endfor %}
+  </svg>
+  <div class="wrap hero__in">
+    <p class="hero__club">{{ site.ragioneSociale }} · dal {{ site.fondazioneFederale }}</p>
+    <h1 class="hero__title" id="hero-title">
+      <span class="hero__word" style="--d:0"><i>1</i>Corri.</span>
+      <span class="hero__word" style="--d:1"><i>2</i>Salta.</span>
+      <span class="hero__word" style="--d:2"><i>3</i>Lancia.</span>
+      <span class="sr-only"> Atletica leggera a Voghera</span>
+    </h1>
+    <div class="hero__foot">
+      <p class="hero__lead">{{ home.heroTesto }}</p>
+      <div class="hero__cta">
+        <a class="btn btn--tartan btn--lg" href="/corsi/#trova">Trova il corso per tuo figlio</a>
+        <a class="btn btn--ghost btn--lg" href="/notizie/">Leggi le ultime notizie</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec news-home" aria-labelledby="news-title">
+  <div class="wrap">
+    <div class="sec__head">
+      <h2 class="h2" id="news-title">Ultime dalla pista</h2>
+      <a class="link-arrow" href="/notizie/">Tutte le notizie</a>
+    </div>
+    <div class="news-grid">
+      {%- set primo = evid or ultimi[0] %}
+      {%- set post = primo %}{% set grande = true %}{% set eager = false %}
+      {% include "partials/card.njk" %}
+      {%- set grande = false %}
+      {%- set nPiccole = 0 %}
+      {%- for post in ultimi %}{% if post.url != primo.url and nPiccole < 4 %}{% set nPiccole = nPiccole + 1 %}
+      {% include "partials/card.njk" %}
+      {%- endif %}{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="sec finder" id="trova" aria-labelledby="finder-title">
+  <div class="wrap finder__grid">
+    <div class="finder__intro">
+      <h2 class="h2" id="finder-title">In che anno è nato tuo figlio?</h2>
+      <p>Scegli l’anno di nascita: ti mostriamo il gruppo, l’istruttore e gli orari della stagione {{ corsi.stagione }}.</p>
+      <p class="finder__note">I corsi si svolgono al Campo Giovani di via Barbieri e, d’inverno, anche in palestra.</p>
+    </div>
+    {% include "partials/finder.njk" %}
+  </div>
+</section>
+
+<section class="sec records-home" aria-labelledby="rec-title">
+  <div class="wrap">
+    <div class="sec__head">
+      <h2 class="h2" id="rec-title">I numeri che restano</h2>
+      <a class="link-arrow" href="/record/">Tutti i record sociali</a>
+    </div>
+    <ol class="rec-strip" data-photofinish>
+      {%- for r in home.recordInVetrina %}
+      {%- set rec = record | dove("specialita", r.specialita) | dove("sesso", r.sesso) | dove("categoria", "Assoluti") | first %}
+      {%- if rec %}
+      <li class="rec-strip__item">
+        <span class="rec-strip__event">{{ rec.specialita }} {{ "donne" if rec.sesso == "F" else "uomini" }}</span>
+        <span class="rec-strip__time">{{ rec.prestazione }}</span>
+        <span class="rec-strip__who">{{ rec.atleta }}</span>
+        <span class="rec-strip__year">{{ rec.anno }}{% if (build.anno - rec.anno) > 30 %} · imbattuto da {{ build.anno - rec.anno }} anni{% endif %}</span>
+      </li>
+      {%- endif %}
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="sec about" aria-labelledby="about-title">
+  <div class="wrap about__grid">
+    <div class="about__text">
+      <h2 class="h2" id="about-title">Al Campo Giovani dal 1955</h2>
+      <p>{{ home.chiSiamo }}</p>
+      <ul class="about__facts">
+        <li><b>{{ site.fidal.atleti }}</b> atleti tesserati FIDAL nel 2026</li>
+        <li><b>{{ site.radici }}</b> l’anno della Società Ginnastica Iriense, da cui tutto è nato</li>
+        <li><b>{{ record | conPrestazione | length }}</b> record sociali, dagli Esordienti agli Assoluti</li>
+      </ul>
+      <div class="about__cta">
+        <a class="btn btn--blue" href="/storia/">La nostra storia</a>
+        <a class="btn btn--line" href="/allenamenti/">Orari degli allenamenti</a>
+      </div>
+    </div>
+    <div class="about__photos">
+      {%- for f in home.fotoChiSiamo %}
+      <figure class="about__ph about__ph--{{ loop.index }}"><img src="{{ f }}" alt="" sizes="(min-width: 1000px) 30vw, 50vw"></figure>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="sec events" aria-labelledby="ev-title">
+  <div class="wrap">
+    <div class="sec__head">
+      <h2 class="h2" id="ev-title">Le gare che organizziamo</h2>
+    </div>
+    <ul class="events__list">
+      {%- for e in eventi %}
+      <li class="event">
+        <p class="event__date"><b>{{ e.periodo | truncate(3, true, "") }}</b><span>{{ e.periodo }}</span></p>
+        <div class="event__body">
+          <p class="event__type">{{ e.tipo }} · {{ e.luogo }}</p>
+          <h3 class="event__title">{{ e.titolo }}</h3>
+          <p>{{ e.descrizione }}</p>
+          {%- if e.link %}<a class="link-arrow" href="{{ e.link }}">Com’è andata l’ultima edizione</a>{% endif %}
+        </div>
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="social-band" aria-labelledby="social-title">
+  <div class="wrap social-band__in">
+    <h2 class="social-band__title" id="social-title">Gare, foto e risultati ogni settimana</h2>
+    <div class="social-band__links">
+      <a class="social-card" href="{{ site.social.instagram }}" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></svg>
+        <span><b>Instagram</b>{{ site.social.instagramNome }}</span>
+      </a>
+      <a class="social-card" href="{{ site.social.facebook }}" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3z" fill="currentColor"/></svg>
+        <span><b>Facebook</b>{{ site.social.facebookNome }}</span>
+      </a>
+    </div>
+  </div>
+</section>
