@@ -1,4 +1,97 @@
 {
- "visti": {},
- "errori": {}
+ "visti": {
+  "https://www.vogheranews.it/wp/2026/11/voghera-03-11-2026-atletica-iriense-ottimo-rildo-guimaraes-alla-maratona-di-istanbul/": {
+   "esito": "doppione",
+   "file": "src/content/articoli/2026/2026-11-11-ottimo-rildo-guimaraes-alla-maratona-di-istanbul.md",
+   "titolo": "Ottimo Rildo Guimaraes alla Maratona di Istanbul",
+   "quando": "2026-12-11T00:25:05.577Z"
+  },
+  "https://www.vogheranews.it/wp/2026/11/voghera-05-11-2026-lotta-allictus-premio-allospedale-iriense-al-sistema-sanitario-provinciale-tutto/": {
+   "esito": "scartato",
+   "motivo": "non parla di sport",
+   "titolo": "Lotta all’Ictus. Premio all’ospedale iriense e al sistema sanitario provinciale tutto",
+   "quando": "2026-12-11T00:25:05.579Z"
+  },
+  "https://www.vogheranews.it/wp/2026/11/voghera-05-11-2026-atletica-al-campo-giovani-si-corre-ad-eliminazione-cominato-cella-vincono-alla-broni-cigognola/": {
+   "esito": "scartato",
+   "motivo": "parla soprattutto di altre società",
+   "titolo": "Al Campo Giovani si corre ad eliminazione. Cominato e Cella vincono alla Broni Cigognola",
+   "quando": "2026-12-11T00:25:05.581Z"
+  },
+  "https://www.vogheranews.it/wp/2026/11/voghera-09-11-2026-atletica-legnari-sfondrini-vincono-nella-gara-ad-eliminazione/": {
+   "esito": "scartato",
+   "motivo": "parla soprattutto di altre società",
+   "titolo": "Legnari e Sfondrini vincono nella Gara ad Eliminazione",
+   "quando": "2026-12-11T00:25:05.582Z"
+  },
+  "https://www.vogheranews.it/wp/2026/11/voghera-09-11-2026-atletica-risultati-delliriense-nelle-ultime-gare-voghera-gravellona/": {
+   "esito": "doppione",
+   "file": "src/content/articoli/2026/2026-11-11-al-campo-giovani-corsa-a-eliminazione-in-chiusura-della-stagione-su-pista.md",
+   "titolo": "I risultati dell’Iriense nelle ultime gare a Voghera e Gravellona",
+   "quando": "2026-12-11T00:25:05.586Z"
+  },
+  "http://www.vogheraseitu.it/journal/sport-2018-19/21759-voghera-gara-ad-eliminazione-in-luce-i-runners-dell-atletica-iriense": {
+   "esito": "doppione",
+   "file": "src/content/articoli/2026/2026-11-11-al-campo-giovani-corsa-a-eliminazione-in-chiusura-della-stagione-su-pista.md",
+   "titolo": "Gara ad eliminazione: in luce i runners dell’Atletica Iriense",
+   "quando": "2026-12-11T00:25:06.508Z"
+  },
+  "https://www.vogheranews.it/wp/2026/11/voghera-11-11-2026-sicurezza-la-polizia-rimpatria-cittadino-straniero-pluripregiudicato-rimpatrio-anche-da-pavia/": {
+   "esito": "scartato",
+   "motivo": "non parla di sport",
+   "titolo": "Sicurezza. La Polizia rimpatria un cittadino straniero pluripregiudicato. Un rimpatrio anche da Pavia",
+   "quando": "2026-12-11T00:25:06.509Z"
+  },
+  "https://www.vogheranews.it/wp/2026/11/voghera-16-11-2026-al-cross-di-robbio-buone-prove-gli-atleti-delliriense/": {
+   "esito": "pubblicato",
+   "file": "src/content/articoli/2026/2026-11-16-al-cross-di-robbio-buone-prove-per-gli-atleti-dell-iriense.md",
+   "titolo": "Al Cross di Robbio buone prove per gli atleti dell’Iriense",
+   "quando": "2026-12-11T00:25:08.053Z"
+  },
+  "https://www.vogheranews.it/wp/2026/11/voghera-24-11-2026-bocce-al-vogherese-giorgio-macellari-il-premio-fib-award-2026/": {
+   "esito": "scartato",
+   "motivo": "l'Atletica Iriense non è nominata (iriense = vogherese)",
+   "titolo": "Bocce. Al vogherese Giorgio Macellari il premio “FIB Award 2026”",
+   "quando": "2026-12-11T00:25:08.055Z"
+  },
+  "https://www.vogheranews.it/wp/2026/11/voghera-26-11-2026-atletica-iriense-guimaraes-sonea-alla-milano-marathon-denise-cavallaro-terza-vigevano/": {
+   "esito": "pubblicato",
+   "file": "src/content/articoli/2026/2026-11-26-guimaraes-e-sonea-alla-milano-half-marathon-denise-cavallaro-terza-a-vigevano.md",
+   "titolo": "Guimaraes e Sonea alla Milano Half Marathon. Denise Cavallaro terza a Vigevano",
+   "quando": "2026-12-11T00:25:09.012Z"
+  },
+  "https://www.vogheranews.it/wp/2026/11/pavia-28-11-2026-consegnate-ieri-le-onorificenze-dellordine-al-merito-della-repubblica/": {
+   "esito": "scartato",
+   "motivo": "l'Atletica Iriense non è nominata (iriense = vogherese)",
+   "titolo": "Consegnate ieri le Onorificenze dell’Ordine al Merito della Repubblica",
+   "quando": "2026-12-11T00:25:09.020Z"
+  },
+  "https://www.vogheranews.it/wp/2026/11/voghera-30-11-2026-ancora-ottimi-risultati-gli-esordienti-delliriense-al-cross-di-vigevano/": {
+   "esito": "doppione",
+   "file": "src/content/articoli/2026/2026-11-30-ancora-ottimi-risultati-per-gli-esordienti-delliriense-al-cross-di-vigevano.md",
+   "titolo": "Ancora ottimi risultati per gli esordienti dell’Iriense al Cross di Vigevano",
+   "quando": "2026-12-11T00:25:09.022Z"
+  },
+  "http://www.vogheraseitu.it/journal/sport-2018-19/21790-voghera-i-piccoli-runner-dell-atletica-iriense-protagonisti-al-cross-di-vigevano": {
+   "esito": "doppione",
+   "file": "src/content/articoli/2026/2026-11-30-ancora-ottimi-risultati-per-gli-esordienti-delliriense-al-cross-di-vigevano.md",
+   "titolo": "I piccoli runner dell'Atletica Iriense protagonisti al cross di Vigevano",
+   "quando": "2026-12-11T00:25:09.700Z"
+  },
+  "https://www.vogheranews.it/wp/2026/12/voghera-04-12-2026-sicurezza-stazione-bordo-dei-treni-ecco-il-bilancio-operativo-della-polizia-ferroviaria-di-voghera-nel-mese-di-novembre/": {
+   "esito": "scartato",
+   "motivo": "l'Atletica Iriense non è nominata (iriense = vogherese)",
+   "titolo": "Sicurezza in stazione e a bordo dei treni. Ecco il bilancio operativo della Polizia Ferroviaria di Voghera nel mese di novembre",
+   "quando": "2026-12-11T00:25:09.702Z"
+  },
+  "https://www.vogheranews.it/wp/2026/12/voghera-10-12-2026-intenso-stage-di-allenamenti-liguria-atleti-atlete-delliriense/": {
+   "esito": "doppione",
+   "file": "src/content/articoli/2026/2026-12-09-intenso-stage-di-allenamenti-in-liguria-per-atleti-e-atlete-delliriense.md",
+   "titolo": "Intenso stage di allenamenti in Liguria per atleti e atlete dell’Iriense",
+   "quando": "2026-12-11T00:25:09.703Z"
+  }
+ },
+ "errori": {},
+ "ultimoControlloVogheranews": "2026-12-11T00:25:01.692Z",
+ "ultimoControlloVogheraSeiTu": "2026-12-11T00:25:05.573Z"
 }
